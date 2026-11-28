@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:40:36+00:00",
+ "updated": "2026-11-28T22:39:35+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -7,7 +7,7 @@
    "tempF": 46,
    "period": "This Afternoon",
    "short": "Mostly Sunny",
-   "snow3dayIn": 2.7
+   "snow3dayIn": 2.9
   },
   {
    "name": "Palisades Tahoe",
@@ -23,7 +23,7 @@
    "name": "Heavenly",
    "area": "South Lake Tahoe, CA",
    "tempF": 42,
-   "period": "This Afternoon",
+   "period": "Today",
    "short": "Partly Sunny",
    "snow3dayIn": 3.1,
    "snowDepthIn": 14,
@@ -35,7 +35,7 @@
    "tempF": 36,
    "period": "This Afternoon",
    "short": "Mostly Sunny",
-   "snow3dayIn": 3.0,
+   "snow3dayIn": 3.4,
    "snowDepthIn": 27,
    "snowDepthDate": "2026-11-27"
   },
@@ -45,7 +45,7 @@
    "tempF": 37,
    "period": "This Afternoon",
    "short": "Sunny",
-   "snow3dayIn": 0.5,
+   "snow3dayIn": 0.6,
    "snowDepthIn": 18,
    "snowDepthDate": "2026-11-27"
   }
