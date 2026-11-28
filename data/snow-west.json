@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:39:35+00:00",
+ "updated": "2026-11-28T23:38:24+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -7,7 +7,7 @@
    "tempF": 46,
    "period": "This Afternoon",
    "short": "Mostly Sunny",
-   "snow3dayIn": 2.9
+   "snow3dayIn": 3.1
   },
   {
    "name": "Palisades Tahoe",
@@ -35,7 +35,7 @@
    "tempF": 36,
    "period": "This Afternoon",
    "short": "Mostly Sunny",
-   "snow3dayIn": 3.4,
+   "snow3dayIn": 3.8,
    "snowDepthIn": 27,
    "snowDepthDate": "2026-11-27"
   },
