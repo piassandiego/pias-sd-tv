@@ -1,43 +1,43 @@
 {
- "updated": "2026-11-29T21:43:01+00:00",
+ "updated": "2026-11-29T22:43:25+00:00",
  "buoys": [
   {
    "waveFt": 2.6,
-   "periodS": 12,
-   "dirDeg": 253.0,
-   "dir": "WSW",
+   "periodS": 11,
+   "dirDeg": 275.0,
+   "dir": "W",
    "waterF": 73,
-   "time": "2026-11-29T20:56:00+00:00",
+   "time": "2026-11-29T21:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
    "waveFt": 1.6,
    "periodS": 11,
-   "dirDeg": 284.0,
-   "dir": "WNW",
+   "dirDeg": 280.0,
+   "dir": "W",
    "waterF": 73,
-   "time": "2026-11-29T20:56:00+00:00",
+   "time": "2026-11-29T21:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
    "waveFt": 3.3,
    "periodS": 13,
-   "dirDeg": 260.0,
-   "dir": "W",
+   "dirDeg": 253.0,
+   "dir": "WSW",
    "waterF": 73,
-   "time": "2026-11-29T20:56:00+00:00",
+   "time": "2026-11-29T21:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
    "waveFt": 3.9,
-   "periodS": 12,
-   "dirDeg": 251.0,
+   "periodS": 13,
+   "dirDeg": 257.0,
    "dir": "WSW",
    "waterF": 73,
-   "time": "2026-11-29T20:56:00+00:00",
+   "time": "2026-11-29T21:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -54,14 +54,14 @@
    "name": "Torrey Pines",
    "windMph": "10",
    "windDir": "SW",
-   "tempF": 72,
+   "tempF": 71,
    "short": "Partly Sunny"
   },
   {
    "name": "La Jolla",
    "windMph": "10",
    "windDir": "S",
-   "tempF": 71,
+   "tempF": 70,
    "short": "Mostly Sunny"
   },
   {

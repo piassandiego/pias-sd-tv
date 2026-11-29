@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T21:42:59+00:00",
+ "updated": "2026-11-29T22:43:23+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
    "tempF": 36,
-   "period": "Today",
-   "short": "Sunny then Chance Light Snow",
+   "period": "This Afternoon",
+   "short": "Chance Light Snow",
    "snow3dayIn": 4.4
   },
   {
@@ -34,8 +34,8 @@
    "area": "Brian Head, UT",
    "tempF": 39,
    "period": "This Afternoon",
-   "short": "Partly Sunny",
-   "snow3dayIn": 7.1,
+   "short": "Mostly Cloudy",
+   "snow3dayIn": 7.3,
    "snowDepthIn": 26,
    "snowDepthDate": "2026-11-28"
   },
