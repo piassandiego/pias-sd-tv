@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:38:24+00:00",
+ "updated": "2026-11-29T00:55:46+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -7,7 +7,7 @@
    "tempF": 46,
    "period": "This Afternoon",
    "short": "Mostly Sunny",
-   "snow3dayIn": 3.1
+   "snow3dayIn": 3.3
   },
   {
    "name": "Palisades Tahoe",
@@ -23,8 +23,8 @@
    "name": "Heavenly",
    "area": "South Lake Tahoe, CA",
    "tempF": 42,
-   "period": "Today",
-   "short": "Partly Sunny",
+   "period": "This Afternoon",
+   "short": "Mostly Sunny",
    "snow3dayIn": 3.1,
    "snowDepthIn": 14,
    "snowDepthDate": "2026-11-27"
@@ -34,8 +34,8 @@
    "area": "Brian Head, UT",
    "tempF": 36,
    "period": "This Afternoon",
-   "short": "Mostly Sunny",
-   "snow3dayIn": 3.8,
+   "short": "Partly Sunny",
+   "snow3dayIn": 4.1,
    "snowDepthIn": 27,
    "snowDepthDate": "2026-11-27"
   },
