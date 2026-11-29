@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:34:30+00:00",
+ "updated": "2026-11-29T05:54:38+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -14,7 +14,7 @@
    "area": "Olympic Valley, CA",
    "tempF": 37,
    "period": "Tonight",
-   "short": "Mostly Clear",
+   "short": "Partly Cloudy",
    "snow3dayIn": 1.7,
    "snowDepthIn": 25,
    "snowDepthDate": "2026-11-27"
@@ -35,7 +35,7 @@
    "tempF": 23,
    "period": "Tonight",
    "short": "Mostly Cloudy",
-   "snow3dayIn": 4.6,
+   "snow3dayIn": 4.8,
    "snowDepthIn": 27,
    "snowDepthDate": "2026-11-27"
   },
