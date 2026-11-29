@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:41:23+00:00",
+ "updated": "2026-11-29T18:45:06+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -7,7 +7,7 @@
    "tempF": 36,
    "period": "Today",
    "short": "Sunny then Chance Light Snow",
-   "snow3dayIn": 1.8
+   "snow3dayIn": 4.4
   },
   {
    "name": "Palisades Tahoe",
@@ -15,7 +15,7 @@
    "tempF": 41,
    "period": "Today",
    "short": "Mostly Sunny then Chance Rain And Snow",
-   "snow3dayIn": 1.7,
+   "snow3dayIn": 1.2,
    "snowDepthIn": 24,
    "snowDepthDate": "2026-11-28"
   },
@@ -24,8 +24,8 @@
    "area": "South Lake Tahoe, CA",
    "tempF": 38,
    "period": "Today",
-   "short": "Mostly Sunny then Chance Light Snow",
-   "snow3dayIn": 3.2,
+   "short": "Sunny then Chance Light Snow",
+   "snow3dayIn": 4.2,
    "snowDepthIn": 13,
    "snowDepthDate": "2026-11-28"
   },
@@ -34,8 +34,8 @@
    "area": "Brian Head, UT",
    "tempF": 39,
    "period": "Today",
-   "short": "Mostly Cloudy",
-   "snow3dayIn": 6.7,
+   "short": "Partly Sunny",
+   "snow3dayIn": 6.5,
    "snowDepthIn": 26,
    "snowDepthDate": "2026-11-28"
   },
@@ -45,7 +45,7 @@
    "tempF": 38,
    "period": "Today",
    "short": "Mostly Sunny",
-   "snow3dayIn": 2.0,
+   "snow3dayIn": 1.9,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-11-28"
   }
