@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:21:46+00:00",
+ "updated": "2026-11-29T12:20:31+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -7,7 +7,7 @@
    "tempF": 33,
    "period": "Overnight",
    "short": "Mostly Cloudy",
-   "snow3dayIn": 2.5
+   "snow3dayIn": 2.9
   },
   {
    "name": "Bear Mountain",
