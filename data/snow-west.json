@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T09:23:17+00:00",
+ "updated": "2026-11-29T10:25:09+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
    "tempF": 31,
-   "period": "Tonight",
+   "period": "Overnight",
    "short": "Mostly Clear",
    "snow3dayIn": 1.8
   },
@@ -23,8 +23,8 @@
    "name": "Heavenly",
    "area": "South Lake Tahoe, CA",
    "tempF": 33,
-   "period": "Tonight",
-   "short": "Partly Cloudy",
+   "period": "Overnight",
+   "short": "Mostly Clear",
    "snow3dayIn": 3.2,
    "snowDepthIn": 13,
    "snowDepthDate": "2026-11-28"
@@ -35,7 +35,7 @@
    "tempF": 23,
    "period": "Overnight",
    "short": "Partly Cloudy",
-   "snow3dayIn": 4.6,
+   "snow3dayIn": 4.9,
    "snowDepthIn": 26,
    "snowDepthDate": "2026-11-28"
   },
@@ -45,7 +45,7 @@
    "tempF": 20,
    "period": "Overnight",
    "short": "Mostly Cloudy",
-   "snow3dayIn": 1.6,
+   "snow3dayIn": 1.7,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-11-28"
   }
