@@ -1,43 +1,43 @@
 {
- "updated": "2026-11-29T12:20:38+00:00",
+ "updated": "2026-11-29T13:37:49+00:00",
  "buoys": [
   {
-   "waveFt": 3.3,
+   "waveFt": 3.6,
    "periodS": 14,
-   "dirDeg": 259.0,
+   "dirDeg": 270.0,
    "dir": "W",
    "waterF": 73,
-   "time": "2026-11-29T11:56:00+00:00",
+   "time": "2026-11-29T12:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 2.3,
-   "periodS": 11,
-   "dirDeg": 284.0,
+   "waveFt": 2.6,
+   "periodS": 13,
+   "dirDeg": 295.0,
    "dir": "WNW",
    "waterF": 73,
-   "time": "2026-11-29T11:56:00+00:00",
+   "time": "2026-11-29T12:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
    "waveFt": 4.3,
    "periodS": 13,
-   "dirDeg": 254.0,
-   "dir": "WSW",
+   "dirDeg": 268.0,
+   "dir": "W",
    "waterF": 73,
-   "time": "2026-11-29T11:56:00+00:00",
+   "time": "2026-11-29T12:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 5.9,
-   "periodS": 15,
-   "dirDeg": 277.0,
+   "waveFt": 5.2,
+   "periodS": 13,
+   "dirDeg": 274.0,
    "dir": "W",
    "waterF": 73,
-   "time": "2026-11-29T11:26:00+00:00",
+   "time": "2026-11-29T12:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -47,7 +47,7 @@
    "name": "Del Mar",
    "windMph": "5",
    "windDir": "E",
-   "tempF": 61,
+   "tempF": 60,
    "short": "Mostly Cloudy"
   },
   {
