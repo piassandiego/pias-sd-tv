@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:26:01+00:00",
+ "updated": "2026-11-30T19:38:07+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -30,7 +30,7 @@
    "area": "Wrightwood",
    "tempF": 48,
    "period": "Today",
-   "short": "Chance Light Rain",
+   "short": "Light Rain Likely",
    "snow3dayIn": 0.0
   }
  ],
