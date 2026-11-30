@@ -1,43 +1,43 @@
 {
- "updated": "2026-11-30T01:02:30+00:00",
+ "updated": "2026-11-30T02:37:59+00:00",
  "buoys": [
   {
    "waveFt": 2.6,
    "periodS": 13,
-   "dirDeg": 247.0,
+   "dirDeg": 242.0,
    "dir": "WSW",
    "waterF": 73,
-   "time": "2026-11-30T00:26:00+00:00",
+   "time": "2026-11-30T01:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
    "waveFt": 1.6,
-   "periodS": 10,
+   "periodS": 11,
    "dirDeg": 284.0,
    "dir": "WNW",
    "waterF": 73,
-   "time": "2026-11-30T00:26:00+00:00",
+   "time": "2026-11-30T01:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 3.3,
-   "periodS": 14,
-   "dirDeg": 264.0,
+   "waveFt": 3.6,
+   "periodS": 13,
+   "dirDeg": 275.0,
    "dir": "W",
    "waterF": 73,
-   "time": "2026-11-30T00:26:00+00:00",
+   "time": "2026-11-30T01:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 3.3,
+   "waveFt": 3.6,
    "periodS": 14,
-   "dirDeg": 244.0,
-   "dir": "WSW",
+   "dirDeg": 259.0,
+   "dir": "W",
    "waterF": 73,
-   "time": "2026-11-30T00:26:00+00:00",
+   "time": "2026-11-30T01:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -48,35 +48,35 @@
    "windMph": "5",
    "windDir": "W",
    "tempF": 70,
-   "short": "Partly Sunny"
+   "short": "Mostly Cloudy"
   },
   {
    "name": "Torrey Pines",
    "windMph": "5",
    "windDir": "SW",
-   "tempF": 67,
-   "short": "Partly Sunny"
+   "tempF": 65,
+   "short": "Mostly Cloudy"
   },
   {
    "name": "La Jolla",
    "windMph": "5",
    "windDir": "SW",
-   "tempF": 67,
-   "short": "Partly Sunny"
+   "tempF": 66,
+   "short": "Mostly Cloudy"
   },
   {
    "name": "Pacific Beach",
    "windMph": "5",
    "windDir": "W",
-   "tempF": 69,
-   "short": "Partly Sunny"
+   "tempF": 68,
+   "short": "Mostly Cloudy"
   },
   {
    "name": "Ocean Beach",
    "windMph": "5",
-   "windDir": "SW",
-   "tempF": 69,
-   "short": "Partly Sunny"
+   "windDir": "W",
+   "tempF": 68,
+   "short": "Mostly Cloudy"
   }
  ],
  "source": "Source: NOAA / CDIP buoys · wind: National Weather Service"
