@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-01T15:03:21+00:00",
+ "updated": "2026-12-01T17:17:20+00:00",
  "buoys": [
   {
-   "waveFt": 6.2,
-   "periodS": 14,
-   "dirDeg": 264.0,
-   "dir": "W",
+   "waveFt": 9.5,
+   "periodS": 6,
+   "dirDeg": 205.0,
+   "dir": "SSW",
    "waterF": 73,
-   "time": "2026-12-01T14:26:00+00:00",
+   "time": "2026-12-01T16:26:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 3.6,
-   "periodS": 13,
-   "dirDeg": 289.0,
-   "dir": "WNW",
+   "waveFt": 5.6,
+   "periodS": 7,
+   "dirDeg": 242.0,
+   "dir": "WSW",
    "waterF": 73,
-   "time": "2026-12-01T14:26:00+00:00",
+   "time": "2026-12-01T16:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 6.9,
-   "periodS": 5,
-   "dirDeg": 204.0,
-   "dir": "SSW",
+   "waveFt": 10.5,
+   "periodS": 7,
+   "dirDeg": 216.0,
+   "dir": "SW",
    "waterF": 73,
-   "time": "2026-12-01T14:26:00+00:00",
+   "time": "2026-12-01T16:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 6.9,
-   "periodS": 13,
-   "dirDeg": 273.0,
-   "dir": "W",
+   "waveFt": 9.8,
+   "periodS": 6,
+   "dirDeg": 212.0,
+   "dir": "SSW",
    "waterF": 72,
-   "time": "2026-12-01T14:26:00+00:00",
+   "time": "2026-12-01T16:26:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -45,7 +45,7 @@
  "spots": [
   {
    "name": "Del Mar",
-   "windMph": "25",
+   "windMph": "30",
    "windDir": "S",
    "tempF": 66,
    "short": "Rain Showers Likely"
@@ -54,28 +54,28 @@
    "name": "Torrey Pines",
    "windMph": "20",
    "windDir": "S",
-   "tempF": 64,
+   "tempF": 66,
    "short": "Rain Showers Likely"
   },
   {
    "name": "La Jolla",
    "windMph": "20",
    "windDir": "S",
-   "tempF": 64,
+   "tempF": 66,
    "short": "Rain Showers Likely"
   },
   {
    "name": "Pacific Beach",
-   "windMph": "20",
+   "windMph": "25",
    "windDir": "S",
-   "tempF": 65,
+   "tempF": 67,
    "short": "Rain Showers Likely"
   },
   {
    "name": "Ocean Beach",
-   "windMph": "20",
+   "windMph": "25",
    "windDir": "S",
-   "tempF": 65,
+   "tempF": 67,
    "short": "Rain Showers Likely"
   }
  ],
