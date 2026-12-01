@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:09:57+00:00",
+ "updated": "2026-12-01T12:44:09+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -7,7 +7,7 @@
    "tempF": 25,
    "period": "Overnight",
    "short": "Snow",
-   "snow3dayIn": 6.4
+   "snow3dayIn": 5.6
   },
   {
    "name": "Palisades Tahoe",
@@ -15,7 +15,7 @@
    "tempF": 32,
    "period": "Overnight",
    "short": "Light Snow",
-   "snow3dayIn": 3.3,
+   "snow3dayIn": 3.5,
    "snowDepthIn": 26,
    "snowDepthDate": "2026-11-30"
   },
@@ -25,7 +25,7 @@
    "tempF": 27,
    "period": "Overnight",
    "short": "Light Snow",
-   "snow3dayIn": 2.9,
+   "snow3dayIn": 2.6,
    "snowDepthIn": 12,
    "snowDepthDate": "2026-11-30"
   },
@@ -35,7 +35,7 @@
    "tempF": 26,
    "period": "Overnight",
    "short": "Slight Chance Light Snow",
-   "snow3dayIn": 4.5,
+   "snow3dayIn": 4.9,
    "snowDepthIn": 25,
    "snowDepthDate": "2026-11-30"
   },
@@ -44,7 +44,7 @@
    "area": "Park City, UT",
    "tempF": 31,
    "period": "Overnight",
-   "short": "Chance Light Snow",
+   "short": "Slight Chance Light Snow",
    "snow3dayIn": 0.6,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-11-30"
