@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-01T00:21:55+00:00",
+ "updated": "2026-12-01T02:35:17+00:00",
  "buoys": [
   {
-   "waveFt": 3.6,
-   "periodS": 13,
-   "dirDeg": 259.0,
-   "dir": "W",
+   "waveFt": 3.3,
+   "periodS": 14,
+   "dirDeg": 218.0,
+   "dir": "SW",
    "waterF": 73,
-   "time": "2026-11-30T23:56:00+00:00",
+   "time": "2026-12-01T01:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 2.3,
+   "waveFt": 2.0,
    "periodS": 13,
-   "dirDeg": 285.0,
+   "dirDeg": 289.0,
    "dir": "WNW",
    "waterF": 73,
-   "time": "2026-11-30T23:56:00+00:00",
+   "time": "2026-12-01T01:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 3.9,
-   "periodS": 13,
-   "dirDeg": 259.0,
-   "dir": "W",
+   "waveFt": 3.3,
+   "periodS": 14,
+   "dirDeg": 216.0,
+   "dir": "SW",
    "waterF": 73,
-   "time": "2026-11-30T23:56:00+00:00",
+   "time": "2026-12-01T01:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 4.3,
+   "waveFt": 4.6,
    "periodS": 13,
-   "dirDeg": 264.0,
-   "dir": "W",
+   "dirDeg": 253.0,
+   "dir": "WSW",
    "waterF": 73,
-   "time": "2026-11-30T23:56:00+00:00",
+   "time": "2026-12-01T01:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -45,7 +45,7 @@
  "spots": [
   {
    "name": "Del Mar",
-   "windMph": "5",
+   "windMph": "10",
    "windDir": "SW",
    "tempF": 69,
    "short": "Rain Showers Likely"
@@ -54,28 +54,28 @@
    "name": "Torrey Pines",
    "windMph": "5",
    "windDir": "SW",
-   "tempF": 69,
+   "tempF": 65,
    "short": "Rain Showers Likely"
   },
   {
    "name": "La Jolla",
    "windMph": "5",
    "windDir": "SW",
-   "tempF": 68,
+   "tempF": 66,
    "short": "Rain Showers Likely"
   },
   {
    "name": "Pacific Beach",
    "windMph": "10",
    "windDir": "SW",
-   "tempF": 69,
+   "tempF": 68,
    "short": "Rain Showers Likely"
   },
   {
    "name": "Ocean Beach",
    "windMph": "10",
    "windDir": "SW",
-   "tempF": 69,
+   "tempF": 68,
    "short": "Rain Showers Likely"
   }
  ],
