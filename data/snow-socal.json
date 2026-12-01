@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T21:29:05+00:00",
+ "updated": "2026-12-01T23:15:25+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
    "area": "Big Bear Mountain Resort",
    "tempF": 41,
-   "period": "This Afternoon",
-   "short": "Rain And Snow Showers",
+   "period": "Today",
+   "short": "Showers And Thunderstorms",
    "snow3dayIn": 6.7
   },
   {
@@ -21,7 +21,7 @@
    "name": "Snow Valley",
    "area": "Running Springs",
    "tempF": 44,
-   "period": "This Afternoon",
+   "period": "Today",
    "short": "Showers And Thunderstorms",
    "snow3dayIn": 1.3
   },
