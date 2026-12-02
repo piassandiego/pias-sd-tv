@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-02T20:59:15+00:00",
+ "updated": "2026-12-02T22:50:30+00:00",
  "buoys": [
   {
-   "waveFt": 7.5,
-   "periodS": 10,
-   "dirDeg": 251.0,
+   "waveFt": 7.9,
+   "periodS": 11,
+   "dirDeg": 242.0,
    "dir": "WSW",
    "waterF": 73,
-   "time": "2026-12-02T20:26:00+00:00",
+   "time": "2026-12-02T21:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 5.2,
-   "periodS": 11,
-   "dirDeg": 280.0,
+   "waveFt": 4.6,
+   "periodS": 8,
+   "dirDeg": 268.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-02T20:26:00+00:00",
+   "time": "2026-12-02T21:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
    "waveFt": 9.2,
-   "periodS": 10,
-   "dirDeg": 251.0,
+   "periodS": 11,
+   "dirDeg": 254.0,
    "dir": "WSW",
    "waterF": 73,
-   "time": "2026-12-02T20:26:00+00:00",
+   "time": "2026-12-02T21:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 10.2,
-   "periodS": 9,
-   "dirDeg": 261.0,
+   "waveFt": 9.8,
+   "periodS": 11,
+   "dirDeg": 270.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-02T20:26:00+00:00",
+   "time": "2026-12-02T22:26:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -46,36 +46,36 @@
   {
    "name": "Del Mar",
    "windMph": "5",
-   "windDir": "SW",
-   "tempF": 66,
+   "windDir": "W",
+   "tempF": 68,
    "short": "Slight Chance Rain Showers"
   },
   {
    "name": "Torrey Pines",
    "windMph": "5",
    "windDir": "W",
-   "tempF": 67,
+   "tempF": 68,
    "short": "Slight Chance Rain Showers"
   },
   {
    "name": "La Jolla",
    "windMph": "5",
-   "windDir": "SW",
-   "tempF": 65,
-   "short": "Slight Chance Rain Showers"
-  },
-  {
-   "name": "Pacific Beach",
-   "windMph": "5",
-   "windDir": "SW",
+   "windDir": "NW",
    "tempF": 66,
    "short": "Slight Chance Rain Showers"
   },
   {
+   "name": "Pacific Beach",
+   "windMph": "10",
+   "windDir": "W",
+   "tempF": 68,
+   "short": "Slight Chance Rain Showers"
+  },
+  {
    "name": "Ocean Beach",
-   "windMph": "0",
-   "windDir": "",
-   "tempF": 67,
+   "windMph": "10",
+   "windDir": "W",
+   "tempF": 68,
    "short": "Slight Chance Rain Showers"
   }
  ],
