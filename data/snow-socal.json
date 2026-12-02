@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-01T23:15:25+00:00",
+ "updated": "2026-12-02T01:09:25+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
-   "area": "Big Bear Mountain Resort",
-   "tempF": 41,
-   "period": "Today",
-   "short": "Showers And Thunderstorms",
-   "snow3dayIn": 6.7
-  },
-  {
-   "name": "Bear Mountain",
    "area": "Big Bear Mountain Resort",
    "tempF": 41,
    "period": "This Afternoon",
@@ -18,11 +10,19 @@
    "snow3dayIn": 6.2
   },
   {
+   "name": "Bear Mountain",
+   "area": "Big Bear Mountain Resort",
+   "tempF": 41,
+   "period": "This Afternoon",
+   "short": "Rain And Snow Showers",
+   "snow3dayIn": 5.8
+  },
+  {
    "name": "Snow Valley",
    "area": "Running Springs",
    "tempF": 44,
-   "period": "Today",
-   "short": "Showers And Thunderstorms",
+   "period": "This Afternoon",
+   "short": "Rain Showers",
    "snow3dayIn": 1.3
   },
   {
@@ -30,7 +30,7 @@
    "area": "Wrightwood",
    "tempF": 48,
    "period": "This Afternoon",
-   "short": "Heavy Rain",
+   "short": "Rain",
    "snow3dayIn": 0.7
   }
  ],
