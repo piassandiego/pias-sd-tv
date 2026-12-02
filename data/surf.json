@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-02T09:02:29+00:00",
+ "updated": "2026-12-02T11:46:36+00:00",
  "buoys": [
   {
-   "waveFt": 8.5,
-   "periodS": 10,
-   "dirDeg": 209.0,
-   "dir": "SSW",
+   "waveFt": 8.9,
+   "periodS": 9,
+   "dirDeg": 216.0,
+   "dir": "SW",
    "waterF": 73,
-   "time": "2026-12-02T08:26:00+00:00",
+   "time": "2026-12-02T10:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 3.9,
-   "periodS": 9,
-   "dirDeg": 250.0,
+   "waveFt": 4.6,
+   "periodS": 8,
+   "dirDeg": 247.0,
    "dir": "WSW",
    "waterF": 72,
-   "time": "2026-12-02T08:26:00+00:00",
+   "time": "2026-12-02T10:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 10.5,
-   "periodS": 9,
-   "dirDeg": 198.0,
+   "waveFt": 9.2,
+   "periodS": 8,
+   "dirDeg": 206.0,
    "dir": "SSW",
    "waterF": 73,
-   "time": "2026-12-02T08:26:00+00:00",
+   "time": "2026-12-02T10:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
    "waveFt": 9.5,
    "periodS": 9,
-   "dirDeg": 197.0,
-   "dir": "SSW",
-   "waterF": 71,
-   "time": "2026-12-02T08:26:00+00:00",
+   "dirDeg": 223.0,
+   "dir": "SW",
+   "waterF": 72,
+   "time": "2026-12-02T11:26:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -46,36 +46,36 @@
   {
    "name": "Del Mar",
    "windMph": "15",
-   "windDir": "E",
-   "tempF": 61,
+   "windDir": "N",
+   "tempF": 60,
    "short": "Rain Showers"
   },
   {
    "name": "Torrey Pines",
    "windMph": "10",
-   "windDir": "E",
-   "tempF": 57,
+   "windDir": "NE",
+   "tempF": 56,
    "short": "Rain Showers"
   },
   {
    "name": "La Jolla",
    "windMph": "10",
-   "windDir": "E",
-   "tempF": 58,
+   "windDir": "N",
+   "tempF": 57,
    "short": "Rain Showers"
   },
   {
    "name": "Pacific Beach",
    "windMph": "10",
-   "windDir": "NE",
-   "tempF": 58,
+   "windDir": "N",
+   "tempF": 57,
    "short": "Rain Showers"
   },
   {
    "name": "Ocean Beach",
    "windMph": "15",
-   "windDir": "NE",
-   "tempF": 59,
+   "windDir": "N",
+   "tempF": 58,
    "short": "Rain Showers"
   }
  ],

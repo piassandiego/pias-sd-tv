@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:02:20+00:00",
+ "updated": "2026-12-02T11:46:28+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -7,7 +7,7 @@
    "tempF": 29,
    "period": "Overnight",
    "short": "Snow Showers",
-   "snow3dayIn": 2.1
+   "snow3dayIn": 1.1
   },
   {
    "name": "Bear Mountain",
@@ -15,7 +15,7 @@
    "tempF": 29,
    "period": "Overnight",
    "short": "Snow Showers",
-   "snow3dayIn": 1.7
+   "snow3dayIn": 0.7
   },
   {
    "name": "Snow Valley",
@@ -23,7 +23,7 @@
    "tempF": 31,
    "period": "Overnight",
    "short": "Snow Showers",
-   "snow3dayIn": 1.2
+   "snow3dayIn": 0.3
   },
   {
    "name": "Mountain High",
@@ -31,7 +31,7 @@
    "tempF": 33,
    "period": "Overnight",
    "short": "Light Snow",
-   "snow3dayIn": 0.3
+   "snow3dayIn": 0.0
   }
  ],
  "source": "Mountain weather & snowfall: National Weather Service (not official resort reports)"
