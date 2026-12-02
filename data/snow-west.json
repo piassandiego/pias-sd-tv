@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T03:49:41+00:00",
+ "updated": "2026-12-02T06:02:37+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
    "tempF": 25,
    "period": "Tonight",
-   "short": "Light Snow Likely",
-   "snow3dayIn": 2.4
+   "short": "Chance Light Snow",
+   "snow3dayIn": 2.1
   },
   {
    "name": "Palisades Tahoe",
@@ -24,8 +24,8 @@
    "area": "South Lake Tahoe, CA",
    "tempF": 26,
    "period": "Tonight",
-   "short": "Light Snow Likely",
-   "snow3dayIn": 2.2,
+   "short": "Slight Chance Light Snow",
+   "snow3dayIn": 1.2,
    "snowDepthIn": 12,
    "snowDepthDate": "2026-11-30"
   },
@@ -35,7 +35,7 @@
    "tempF": 27,
    "period": "Tonight",
    "short": "Light Snow",
-   "snow3dayIn": 10.7,
+   "snow3dayIn": 10.5,
    "snowDepthIn": 25,
    "snowDepthDate": "2026-11-30"
   },
@@ -45,7 +45,7 @@
    "tempF": 33,
    "period": "Tonight",
    "short": "Slight Chance Light Snow",
-   "snow3dayIn": 2.8,
+   "snow3dayIn": 3.3,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-11-30"
   }
