@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:50:27+00:00",
+ "updated": "2026-12-03T00:54:20+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -34,8 +34,8 @@
    "area": "Brian Head, UT",
    "tempF": 31,
    "period": "This Afternoon",
-   "short": "Chance Light Snow",
-   "snow3dayIn": 9.3,
+   "short": "Slight Chance Light Snow",
+   "snow3dayIn": 9.2,
    "snowDepthIn": 25,
    "snowDepthDate": "2026-12-01"
   },
@@ -45,7 +45,7 @@
    "tempF": 38,
    "period": "This Afternoon",
    "short": "Chance Light Snow",
-   "snow3dayIn": 9.9,
+   "snow3dayIn": 10.1,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-12-01"
   }

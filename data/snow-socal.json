@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:50:22+00:00",
+ "updated": "2026-12-03T00:54:13+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -22,7 +22,7 @@
    "area": "Running Springs",
    "tempF": 40,
    "period": "This Afternoon",
-   "short": "Partly Sunny",
+   "short": "Mostly Sunny",
    "snow3dayIn": 0.0
   },
   {

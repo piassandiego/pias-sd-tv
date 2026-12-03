@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-02T22:50:30+00:00",
+ "updated": "2026-12-03T00:54:22+00:00",
  "buoys": [
   {
-   "waveFt": 7.9,
+   "waveFt": 8.2,
    "periodS": 11,
-   "dirDeg": 242.0,
+   "dirDeg": 250.0,
    "dir": "WSW",
    "waterF": 73,
-   "time": "2026-12-02T21:56:00+00:00",
+   "time": "2026-12-03T00:26:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 4.6,
-   "periodS": 8,
-   "dirDeg": 268.0,
+   "waveFt": 4.9,
+   "periodS": 11,
+   "dirDeg": 278.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-02T21:56:00+00:00",
+   "time": "2026-12-03T00:26:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 9.2,
-   "periodS": 11,
-   "dirDeg": 254.0,
-   "dir": "WSW",
-   "waterF": 73,
-   "time": "2026-12-02T21:56:00+00:00",
+   "waveFt": 9.5,
+   "periodS": 12,
+   "dirDeg": 264.0,
+   "dir": "W",
+   "waterF": 72,
+   "time": "2026-12-03T00:26:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 9.8,
-   "periodS": 11,
-   "dirDeg": 270.0,
+   "waveFt": 11.8,
+   "periodS": 10,
+   "dirDeg": 266.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-02T22:26:00+00:00",
+   "time": "2026-12-03T00:26:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -45,21 +45,21 @@
  "spots": [
   {
    "name": "Del Mar",
-   "windMph": "5",
+   "windMph": "10",
    "windDir": "W",
    "tempF": 68,
-   "short": "Slight Chance Rain Showers"
+   "short": "Mostly Sunny"
   },
   {
    "name": "Torrey Pines",
-   "windMph": "5",
+   "windMph": "10",
    "windDir": "W",
-   "tempF": 68,
-   "short": "Slight Chance Rain Showers"
+   "tempF": 66,
+   "short": "Mostly Sunny"
   },
   {
    "name": "La Jolla",
-   "windMph": "5",
+   "windMph": "10",
    "windDir": "NW",
    "tempF": 66,
    "short": "Slight Chance Rain Showers"
@@ -67,8 +67,8 @@
   {
    "name": "Pacific Beach",
    "windMph": "10",
-   "windDir": "W",
-   "tempF": 68,
+   "windDir": "NW",
+   "tempF": 67,
    "short": "Slight Chance Rain Showers"
   },
   {
