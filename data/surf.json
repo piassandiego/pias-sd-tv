@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-03T21:01:04+00:00",
+ "updated": "2026-12-03T22:44:53+00:00",
  "buoys": [
   {
    "waveFt": 4.6,
-   "periodS": 11,
-   "dirDeg": 288.0,
-   "dir": "WNW",
+   "periodS": 12,
+   "dirDeg": 260.0,
+   "dir": "W",
    "waterF": 73,
-   "time": "2026-12-03T20:26:00+00:00",
+   "time": "2026-12-03T21:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
    "waveFt": 3.9,
-   "periodS": 10,
-   "dirDeg": 288.0,
+   "periodS": 11,
+   "dirDeg": 287.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-03T20:26:00+00:00",
+   "time": "2026-12-03T21:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
    "waveFt": 4.9,
-   "periodS": 14,
-   "dirDeg": 263.0,
+   "periodS": 13,
+   "dirDeg": 270.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-03T20:26:00+00:00",
+   "time": "2026-12-03T21:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
    "waveFt": 6.2,
-   "periodS": 13,
-   "dirDeg": 278.0,
+   "periodS": 12,
+   "dirDeg": 277.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-03T20:26:00+00:00",
+   "time": "2026-12-03T21:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -75,7 +75,7 @@
    "name": "Ocean Beach",
    "windMph": "10",
    "windDir": "SW",
-   "tempF": 67,
+   "tempF": 66,
    "short": "Chance Rain Showers"
   }
  ],
