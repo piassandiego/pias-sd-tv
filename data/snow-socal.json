@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:00:52+00:00",
+ "updated": "2026-12-03T16:43:27+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -14,7 +14,7 @@
    "area": "Big Bear Mountain Resort",
    "tempF": 41,
    "period": "Today",
-   "short": "Partly Sunny then Chance Rain And Snow Showers",
+   "short": "Mostly Cloudy then Chance Rain And Snow Showers",
    "snow3dayIn": 0.1
   },
   {
