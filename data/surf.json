@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-03T22:44:53+00:00",
+ "updated": "2026-12-04T01:12:03+00:00",
  "buoys": [
   {
    "waveFt": 4.6,
-   "periodS": 12,
-   "dirDeg": 260.0,
-   "dir": "W",
+   "periodS": 13,
+   "dirDeg": 249.0,
+   "dir": "WSW",
    "waterF": 73,
-   "time": "2026-12-03T21:56:00+00:00",
+   "time": "2026-12-04T00:26:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 3.9,
-   "periodS": 11,
-   "dirDeg": 287.0,
-   "dir": "WNW",
+   "waveFt": 3.3,
+   "periodS": 7,
+   "dirDeg": 270.0,
+   "dir": "W",
    "waterF": 72,
-   "time": "2026-12-03T21:56:00+00:00",
+   "time": "2026-12-04T00:26:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
    "waveFt": 4.9,
    "periodS": 13,
-   "dirDeg": 270.0,
-   "dir": "W",
+   "dirDeg": 253.0,
+   "dir": "WSW",
    "waterF": 72,
-   "time": "2026-12-03T21:56:00+00:00",
+   "time": "2026-12-04T00:26:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 6.2,
-   "periodS": 12,
+   "waveFt": 5.6,
+   "periodS": 13,
    "dirDeg": 277.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-03T21:56:00+00:00",
+   "time": "2026-12-04T00:26:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -46,35 +46,35 @@
   {
    "name": "Del Mar",
    "windMph": "10",
-   "windDir": "SW",
+   "windDir": "W",
    "tempF": 67,
    "short": "Chance Rain Showers"
   },
   {
    "name": "Torrey Pines",
    "windMph": "10",
-   "windDir": "SW",
-   "tempF": 66,
+   "windDir": "W",
+   "tempF": 64,
    "short": "Chance Rain Showers"
   },
   {
    "name": "La Jolla",
    "windMph": "10",
-   "windDir": "SW",
-   "tempF": 65,
+   "windDir": "W",
+   "tempF": 64,
    "short": "Chance Rain Showers"
   },
   {
    "name": "Pacific Beach",
    "windMph": "10",
-   "windDir": "SW",
+   "windDir": "W",
    "tempF": 66,
    "short": "Chance Rain Showers"
   },
   {
    "name": "Ocean Beach",
    "windMph": "10",
-   "windDir": "SW",
+   "windDir": "W",
    "tempF": 66,
    "short": "Chance Rain Showers"
   }
