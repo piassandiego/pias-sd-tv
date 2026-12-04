@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-04T05:57:43+00:00",
+ "updated": "2026-12-04T07:17:34+00:00",
  "buoys": [
   {
-   "waveFt": 4.6,
-   "periodS": 12,
-   "dirDeg": 270.0,
+   "waveFt": 4.9,
+   "periodS": 11,
+   "dirDeg": 274.0,
    "dir": "W",
    "waterF": 73,
-   "time": "2026-12-04T05:26:00+00:00",
+   "time": "2026-12-04T06:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
    "waveFt": 3.9,
-   "periodS": 11,
-   "dirDeg": 289.0,
-   "dir": "WNW",
+   "periodS": 5,
+   "dirDeg": 281.0,
+   "dir": "W",
    "waterF": 72,
-   "time": "2026-12-04T05:26:00+00:00",
+   "time": "2026-12-04T06:26:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
    "waveFt": 4.9,
    "periodS": 13,
-   "dirDeg": 237.0,
+   "dirDeg": 246.0,
    "dir": "WSW",
    "waterF": 71,
-   "time": "2026-12-04T05:26:00+00:00",
+   "time": "2026-12-04T06:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 6.2,
-   "periodS": 11,
-   "dirDeg": 277.0,
+   "waveFt": 5.6,
+   "periodS": 13,
+   "dirDeg": 274.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-04T05:26:00+00:00",
+   "time": "2026-12-04T06:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -47,35 +47,35 @@
    "name": "Del Mar",
    "windMph": "10",
    "windDir": "W",
-   "tempF": 65,
+   "tempF": 64,
    "short": "Chance Rain Showers"
   },
   {
    "name": "Torrey Pines",
-   "windMph": "5",
-   "windDir": "SW",
-   "tempF": 60,
+   "windMph": "10",
+   "windDir": "W",
+   "tempF": 59,
    "short": "Chance Rain Showers"
   },
   {
    "name": "La Jolla",
-   "windMph": "5",
-   "windDir": "SW",
-   "tempF": 62,
+   "windMph": "10",
+   "windDir": "W",
+   "tempF": 61,
    "short": "Chance Rain Showers"
   },
   {
    "name": "Pacific Beach",
-   "windMph": "5",
+   "windMph": "10",
    "windDir": "W",
-   "tempF": 64,
+   "tempF": 63,
    "short": "Chance Rain Showers"
   },
   {
    "name": "Ocean Beach",
-   "windMph": "5",
+   "windMph": "10",
    "windDir": "W",
-   "tempF": 64,
+   "tempF": 63,
    "short": "Chance Rain Showers"
   }
  ],

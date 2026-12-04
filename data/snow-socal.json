@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T04:48:19+00:00",
+ "updated": "2026-12-04T07:17:26+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
    "area": "Big Bear Mountain Resort",
    "tempF": 27,
    "period": "Tonight",
-   "short": "Rain And Snow Showers Likely",
+   "short": "Snow Showers Likely",
    "snow3dayIn": 0.1
   },
   {
@@ -14,7 +14,7 @@
    "area": "Big Bear Mountain Resort",
    "tempF": 27,
    "period": "Tonight",
-   "short": "Rain And Snow Showers Likely",
+   "short": "Snow Showers Likely",
    "snow3dayIn": 0.0
   },
   {
@@ -30,7 +30,7 @@
    "area": "Wrightwood",
    "tempF": 29,
    "period": "Tonight",
-   "short": "Mostly Cloudy",
+   "short": "Partly Cloudy",
    "snow3dayIn": 0.0
   }
  ],
