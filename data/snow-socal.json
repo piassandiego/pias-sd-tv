@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-04T08:49:01+00:00",
+ "updated": "2026-12-04T10:04:13+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
    "area": "Big Bear Mountain Resort",
-   "tempF": 27,
+   "tempF": 28,
    "period": "Overnight",
-   "short": "Snow Showers Likely",
-   "snow3dayIn": 0.1
+   "short": "Chance Snow Showers",
+   "snow3dayIn": 0.0
   },
   {
    "name": "Bear Mountain",
    "area": "Big Bear Mountain Resort",
-   "tempF": 27,
+   "tempF": 29,
    "period": "Overnight",
-   "short": "Snow Showers Likely",
+   "short": "Chance Snow Showers",
    "snow3dayIn": 0.0
   },
   {
@@ -22,7 +22,7 @@
    "area": "Running Springs",
    "tempF": 31,
    "period": "Overnight",
-   "short": "Rain And Snow Showers Likely",
+   "short": "Chance Rain Showers",
    "snow3dayIn": 0.0
   },
   {
