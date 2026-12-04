@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:57:03+00:00",
+ "updated": "2026-12-04T19:02:42+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -14,7 +14,7 @@
    "area": "Olympic Valley, CA",
    "tempF": 28,
    "period": "Today",
-   "short": "Slight Chance Light Snow then Widespread Frost",
+   "short": "Widespread Frost",
    "snow3dayIn": 0.0,
    "snowDepthIn": 34,
    "snowDepthDate": "2026-12-03"
@@ -33,9 +33,9 @@
    "name": "Brian Head",
    "area": "Brian Head, UT",
    "tempF": 28,
-   "period": "Today",
-   "short": "Chance Snow",
-   "snow3dayIn": 1.0,
+   "period": "This Afternoon",
+   "short": "Mostly Sunny",
+   "snow3dayIn": 1.3,
    "snowDepthIn": 28,
    "snowDepthDate": "2026-12-03"
   },
@@ -43,9 +43,9 @@
    "name": "Park City",
    "area": "Park City, UT",
    "tempF": 36,
-   "period": "Today",
+   "period": "This Afternoon",
    "short": "Light Snow",
-   "snow3dayIn": 6.4,
+   "snow3dayIn": 4.5,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-12-03"
   }
