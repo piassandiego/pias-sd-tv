@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-04T19:02:46+00:00",
+ "updated": "2026-12-04T20:22:56+00:00",
  "buoys": [
   {
-   "waveFt": 6.9,
+   "waveFt": 7.2,
    "periodS": 8,
-   "dirDeg": 285.0,
+   "dirDeg": 284.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-04T18:26:00+00:00",
+   "time": "2026-12-04T19:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 6.2,
+   "waveFt": 6.6,
    "periodS": 8,
    "dirDeg": 287.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-04T18:26:00+00:00",
+   "time": "2026-12-04T19:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 8.5,
+   "waveFt": 8.2,
    "periodS": 8,
-   "dirDeg": 288.0,
+   "dirDeg": 289.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-04T18:26:00+00:00",
+   "time": "2026-12-04T19:26:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 9.5,
-   "periodS": 8,
-   "dirDeg": 291.0,
+   "waveFt": 9.8,
+   "periodS": 9,
+   "dirDeg": 282.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-04T18:26:00+00:00",
+   "time": "2026-12-04T19:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -45,37 +45,37 @@
  "spots": [
   {
    "name": "Del Mar",
-   "windMph": "15",
-   "windDir": "NW",
-   "tempF": 67,
-   "short": "Sunny"
-  },
-  {
-   "name": "Torrey Pines",
-   "windMph": "10",
+   "windMph": "20",
    "windDir": "NW",
    "tempF": 65,
    "short": "Sunny"
   },
   {
-   "name": "La Jolla",
-   "windMph": "10",
+   "name": "Torrey Pines",
+   "windMph": "15",
    "windDir": "NW",
    "tempF": 64,
    "short": "Sunny"
   },
   {
-   "name": "Pacific Beach",
-   "windMph": "10",
+   "name": "La Jolla",
+   "windMph": "15",
    "windDir": "NW",
-   "tempF": 67,
+   "tempF": 62,
+   "short": "Sunny"
+  },
+  {
+   "name": "Pacific Beach",
+   "windMph": "15",
+   "windDir": "NW",
+   "tempF": 64,
    "short": "Sunny"
   },
   {
    "name": "Ocean Beach",
    "windMph": "15",
    "windDir": "NW",
-   "tempF": 67,
+   "tempF": 65,
    "short": "Sunny"
   }
  ],

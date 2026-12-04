@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T19:02:42+00:00",
+ "updated": "2026-12-04T20:22:53+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
    "tempF": 18,
-   "period": "Today",
+   "period": "This Afternoon",
    "short": "Mostly Sunny",
    "snow3dayIn": 0.0
   },
@@ -13,7 +13,7 @@
    "name": "Palisades Tahoe",
    "area": "Olympic Valley, CA",
    "tempF": 28,
-   "period": "Today",
+   "period": "This Afternoon",
    "short": "Widespread Frost",
    "snow3dayIn": 0.0,
    "snowDepthIn": 34,
@@ -23,7 +23,7 @@
    "name": "Heavenly",
    "area": "South Lake Tahoe, CA",
    "tempF": 23,
-   "period": "Today",
+   "period": "This Afternoon",
    "short": "Mostly Sunny",
    "snow3dayIn": 0.0,
    "snowDepthIn": 17,
@@ -35,7 +35,7 @@
    "tempF": 28,
    "period": "This Afternoon",
    "short": "Mostly Sunny",
-   "snow3dayIn": 1.3,
+   "snow3dayIn": 0.9,
    "snowDepthIn": 28,
    "snowDepthDate": "2026-12-03"
   },
@@ -44,8 +44,8 @@
    "area": "Park City, UT",
    "tempF": 36,
    "period": "This Afternoon",
-   "short": "Light Snow",
-   "snow3dayIn": 4.5,
+   "short": "Snow",
+   "snow3dayIn": 5.8,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-12-03"
   }
