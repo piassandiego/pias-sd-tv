@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:28:48+00:00",
+ "updated": "2026-12-04T12:39:26+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -24,8 +24,8 @@
    "area": "South Lake Tahoe, CA",
    "tempF": 16,
    "period": "Overnight",
-   "short": "Chance Light Snow",
-   "snow3dayIn": 0.1,
+   "short": "Slight Chance Light Snow",
+   "snow3dayIn": 0.0,
    "snowDepthIn": 17,
    "snowDepthDate": "2026-12-03"
   },
@@ -34,8 +34,8 @@
    "area": "Brian Head, UT",
    "tempF": 21,
    "period": "Overnight",
-   "short": "Snow And Areas Of Blowing Snow",
-   "snow3dayIn": 3.8,
+   "short": "Snow",
+   "snow3dayIn": 3.5,
    "snowDepthIn": 28,
    "snowDepthDate": "2026-12-03"
   },
@@ -45,7 +45,7 @@
    "tempF": 27,
    "period": "Overnight",
    "short": "Light Snow",
-   "snow3dayIn": 7.4,
+   "snow3dayIn": 7.3,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-12-03"
   }
