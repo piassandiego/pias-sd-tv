@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:03:42+00:00",
+ "updated": "2026-12-05T17:18:49+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -45,7 +45,7 @@
    "tempF": 27,
    "period": "Today",
    "short": "Light Snow",
-   "snow3dayIn": 2.3,
+   "snow3dayIn": 2.2,
    "snowDepthIn": 29,
    "snowDepthDate": "2026-12-04"
   }
