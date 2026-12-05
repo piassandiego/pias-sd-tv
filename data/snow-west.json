@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:26:37+00:00",
+ "updated": "2026-12-05T00:28:23+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -44,8 +44,8 @@
    "area": "Park City, UT",
    "tempF": 36,
    "period": "This Afternoon",
-   "short": "Snow Likely",
-   "snow3dayIn": 4.4,
+   "short": "Light Snow Likely",
+   "snow3dayIn": 4.1,
    "snowDepthIn": 20,
    "snowDepthDate": "2026-12-03"
   }
