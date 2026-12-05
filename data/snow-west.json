@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:53:52+00:00",
+ "updated": "2026-12-05T10:51:24+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -35,7 +35,9 @@
    "tempF": 11,
    "period": "Overnight",
    "short": "Slight Chance Light Snow",
-   "snow3dayIn": 0.1
+   "snow3dayIn": 0.0,
+   "snowDepthIn": 36,
+   "snowDepthDate": "2026-12-04"
   },
   {
    "name": "Park City",
@@ -43,7 +45,9 @@
    "tempF": 20,
    "period": "Overnight",
    "short": "Chance Light Snow",
-   "snow3dayIn": 2.5
+   "snow3dayIn": 2.4,
+   "snowDepthIn": 29,
+   "snowDepthDate": "2026-12-04"
   }
  ],
  "source": "Mountain weather & snowfall: National Weather Service (not official resort reports); snow depth: USDA NRCS SNOTEL"
