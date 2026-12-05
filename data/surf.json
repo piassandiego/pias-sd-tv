@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-05T11:48:50+00:00",
+ "updated": "2026-12-05T12:55:06+00:00",
  "buoys": [
   {
    "waveFt": 6.2,
-   "periodS": 13,
-   "dirDeg": 275.0,
-   "dir": "W",
+   "periodS": 12,
+   "dirDeg": 285.0,
+   "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-05T10:56:00+00:00",
+   "time": "2026-12-05T12:26:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
    "waveFt": 5.6,
    "periodS": 13,
-   "dirDeg": 295.0,
+   "dirDeg": 294.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-05T10:56:00+00:00",
+   "time": "2026-12-05T12:26:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
    "waveFt": 6.2,
-   "periodS": 13,
-   "dirDeg": 273.0,
-   "dir": "W",
+   "periodS": 7,
+   "dirDeg": 287.0,
+   "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-05T10:56:00+00:00",
+   "time": "2026-12-05T12:26:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 8.9,
-   "periodS": 8,
-   "dirDeg": 284.0,
+   "waveFt": 7.9,
+   "periodS": 11,
+   "dirDeg": 282.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-05T10:56:00+00:00",
+   "time": "2026-12-05T12:26:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -46,28 +46,28 @@
   {
    "name": "Del Mar",
    "windMph": "5",
-   "windDir": "NW",
+   "windDir": "N",
    "tempF": 57,
    "short": "Clear"
   },
   {
    "name": "Torrey Pines",
    "windMph": "5",
-   "windDir": "N",
-   "tempF": 52,
+   "windDir": "NE",
+   "tempF": 51,
    "short": "Clear"
   },
   {
    "name": "La Jolla",
    "windMph": "5",
-   "windDir": "NW",
-   "tempF": 54,
+   "windDir": "N",
+   "tempF": 53,
    "short": "Clear"
   },
   {
    "name": "Pacific Beach",
-   "windMph": "0",
-   "windDir": "",
+   "windMph": "5",
+   "windDir": "N",
    "tempF": 55,
    "short": "Clear"
   },
@@ -76,7 +76,7 @@
    "windMph": "5",
    "windDir": "NE",
    "tempF": 55,
-   "short": "Mostly Clear"
+   "short": "Clear"
   }
  ],
  "source": "Source: NOAA / CDIP buoys · wind: National Weather Service"
