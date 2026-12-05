@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T08:34:46+00:00",
+ "updated": "2026-12-05T09:53:52+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
    "tempF": 8,
-   "period": "Tonight",
+   "period": "Overnight",
    "short": "Mostly Clear",
    "snow3dayIn": 0.0
   },
@@ -15,7 +15,9 @@
    "tempF": 19,
    "period": "Overnight",
    "short": "Mostly Clear",
-   "snow3dayIn": 0.0
+   "snow3dayIn": 0.0,
+   "snowDepthIn": 35,
+   "snowDepthDate": "2026-12-04"
   },
   {
    "name": "Heavenly",
@@ -23,14 +25,16 @@
    "tempF": 11,
    "period": "Overnight",
    "short": "Mostly Clear",
-   "snow3dayIn": 0.0
+   "snow3dayIn": 0.0,
+   "snowDepthIn": 16,
+   "snowDepthDate": "2026-12-04"
   },
   {
    "name": "Brian Head",
    "area": "Brian Head, UT",
    "tempF": 11,
    "period": "Overnight",
-   "short": "Chance Light Snow",
+   "short": "Slight Chance Light Snow",
    "snow3dayIn": 0.1
   },
   {
@@ -42,5 +46,5 @@
    "snow3dayIn": 2.5
   }
  ],
- "source": "Mountain weather & snowfall: National Weather Service (not official resort reports)"
+ "source": "Mountain weather & snowfall: National Weather Service (not official resort reports); snow depth: USDA NRCS SNOTEL"
 }

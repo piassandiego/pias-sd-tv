@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:34:48+00:00",
+ "updated": "2026-12-05T09:53:55+00:00",
  "buoys": [
   {
    "waveFt": 7.2,
@@ -7,37 +7,37 @@
    "dirDeg": 278.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-05T07:56:00+00:00",
+   "time": "2026-12-05T08:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
    "waveFt": 6.2,
    "periodS": 7,
-   "dirDeg": 285.0,
+   "dirDeg": 282.0,
    "dir": "WNW",
    "waterF": 71,
-   "time": "2026-12-05T07:26:00+00:00",
+   "time": "2026-12-05T08:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 7.2,
-   "periodS": 11,
-   "dirDeg": 280.0,
+   "waveFt": 6.9,
+   "periodS": 8,
+   "dirDeg": 278.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-05T07:56:00+00:00",
+   "time": "2026-12-05T08:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 9.2,
-   "periodS": 11,
-   "dirDeg": 282.0,
+   "waveFt": 9.5,
+   "periodS": 8,
+   "dirDeg": 288.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-05T07:56:00+00:00",
+   "time": "2026-12-05T08:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -45,38 +45,38 @@
  "spots": [
   {
    "name": "Del Mar",
-   "windMph": "10",
+   "windMph": "5",
    "windDir": "N",
-   "tempF": 59,
-   "short": "Mostly Clear"
+   "tempF": 58,
+   "short": "Clear"
   },
   {
    "name": "Torrey Pines",
    "windMph": "5",
-   "windDir": "N",
-   "tempF": 54,
-   "short": "Mostly Clear"
+   "windDir": "NE",
+   "tempF": 53,
+   "short": "Clear"
   },
   {
    "name": "La Jolla",
    "windMph": "5",
    "windDir": "N",
-   "tempF": 55,
-   "short": "Mostly Clear"
+   "tempF": 54,
+   "short": "Clear"
   },
   {
    "name": "Pacific Beach",
    "windMph": "5",
    "windDir": "N",
-   "tempF": 58,
-   "short": "Mostly Clear"
+   "tempF": 57,
+   "short": "Clear"
   },
   {
    "name": "Ocean Beach",
    "windMph": "5",
    "windDir": "N",
-   "tempF": 58,
-   "short": "Partly Cloudy"
+   "tempF": 57,
+   "short": "Mostly Clear"
   }
  ],
  "source": "Source: NOAA / CDIP buoys · wind: National Weather Service"
