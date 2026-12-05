@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:09:50+00:00",
+ "updated": "2026-12-05T08:34:46+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -13,21 +13,17 @@
    "name": "Palisades Tahoe",
    "area": "Olympic Valley, CA",
    "tempF": 19,
-   "period": "Tonight",
+   "period": "Overnight",
    "short": "Mostly Clear",
-   "snow3dayIn": 0.0,
-   "snowDepthIn": 34,
-   "snowDepthDate": "2026-12-03"
+   "snow3dayIn": 0.0
   },
   {
    "name": "Heavenly",
    "area": "South Lake Tahoe, CA",
    "tempF": 11,
-   "period": "Tonight",
+   "period": "Overnight",
    "short": "Mostly Clear",
-   "snow3dayIn": 0.0,
-   "snowDepthIn": 17,
-   "snowDepthDate": "2026-12-03"
+   "snow3dayIn": 0.0
   },
   {
    "name": "Brian Head",
@@ -35,9 +31,7 @@
    "tempF": 11,
    "period": "Overnight",
    "short": "Chance Light Snow",
-   "snow3dayIn": 0.2,
-   "snowDepthIn": 28,
-   "snowDepthDate": "2026-12-03"
+   "snow3dayIn": 0.1
   },
   {
    "name": "Park City",
@@ -45,10 +39,8 @@
    "tempF": 20,
    "period": "Overnight",
    "short": "Chance Light Snow",
-   "snow3dayIn": 2.6,
-   "snowDepthIn": 20,
-   "snowDepthDate": "2026-12-03"
+   "snow3dayIn": 2.5
   }
  ],
- "source": "Mountain weather & snowfall: National Weather Service (not official resort reports); snow depth: USDA NRCS SNOTEL"
+ "source": "Mountain weather & snowfall: National Weather Service (not official resort reports)"
 }

@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-05T07:09:42+00:00",
+ "updated": "2026-12-05T08:30:49+00:00",
  "place": "Rancho Peñasquitos · 9925 Carmel Mountain Rd",
  "current": {
-  "tempF": 55,
+  "tempF": 52,
   "text": "Clear",
-  "windMph": 8,
-  "windDir": "ENE",
-  "humidity": 69,
+  "windMph": 7,
+  "windDir": "NNE",
+  "humidity": 77,
   "station": "KNKX",
-  "obsTime": "2026-12-05T05:55:00+00:00"
+  "obsTime": "2026-12-05T07:55:00+00:00"
  },
  "today": {
-  "high": 50,
-  "low": 45,
+  "high": 65,
+  "low": 46,
   "short": "Clear",
-  "name": "Tonight"
+  "name": "Overnight"
  },
  "outlook": [
   {
-   "name": "Saturday",
-   "high": 63,
-   "low": 44,
-   "short": "Sunny",
-   "pop": 0
-  },
-  {
    "name": "Sunday",
-   "high": 65,
-   "low": 43,
+   "high": 67,
+   "low": 45,
    "short": "Sunny",
    "pop": 6
   },
   {
    "name": "Monday",
-   "high": 65,
-   "low": 42,
+   "high": 66,
+   "low": 43,
    "short": "Sunny",
-   "pop": 8
+   "pop": 6
+  },
+  {
+   "name": "Tuesday",
+   "high": 70,
+   "low": 44,
+   "short": "Sunny",
+   "pop": 0
   }
  ],
  "source": "National Weather Service"
