@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-05T12:55:03+00:00",
+ "updated": "2026-12-05T14:03:42+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
-   "tempF": 8,
-   "period": "Overnight",
-   "short": "Clear",
+   "tempF": 27,
+   "period": "Today",
+   "short": "Sunny",
    "snow3dayIn": 0.0
   },
   {
    "name": "Palisades Tahoe",
    "area": "Olympic Valley, CA",
-   "tempF": 19,
-   "period": "Overnight",
-   "short": "Mostly Clear",
+   "tempF": 33,
+   "period": "Today",
+   "short": "Widespread Frost",
    "snow3dayIn": 0.0,
    "snowDepthIn": 35,
    "snowDepthDate": "2026-12-04"
@@ -22,9 +22,9 @@
   {
    "name": "Heavenly",
    "area": "South Lake Tahoe, CA",
-   "tempF": 11,
-   "period": "Overnight",
-   "short": "Mostly Cloudy",
+   "tempF": 25,
+   "period": "Today",
+   "short": "Sunny",
    "snow3dayIn": 0.0,
    "snowDepthIn": 16,
    "snowDepthDate": "2026-12-04"
@@ -32,8 +32,8 @@
   {
    "name": "Brian Head",
    "area": "Brian Head, UT",
-   "tempF": 11,
-   "period": "Overnight",
+   "tempF": 19,
+   "period": "Today",
    "short": "Mostly Cloudy",
    "snow3dayIn": 0.0,
    "snowDepthIn": 36,
@@ -42,10 +42,10 @@
   {
    "name": "Park City",
    "area": "Park City, UT",
-   "tempF": 20,
-   "period": "Overnight",
-   "short": "Chance Light Snow",
-   "snow3dayIn": 2.4,
+   "tempF": 27,
+   "period": "Today",
+   "short": "Light Snow",
+   "snow3dayIn": 2.3,
    "snowDepthIn": 29,
    "snowDepthDate": "2026-12-04"
   }
