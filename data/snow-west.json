@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T02:53:04+00:00",
+ "updated": "2026-12-06T03:58:49+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
    "tempF": 12,
    "period": "Tonight",
-   "short": "Partly Cloudy",
+   "short": "Mostly Cloudy",
    "snow3dayIn": 0.0
   },
   {
@@ -38,7 +38,7 @@
    "area": "Park City, UT",
    "tempF": 15,
    "period": "Tonight",
-   "short": "Light Snow Likely then Mostly Cloudy",
+   "short": "Slight Chance Light Snow then Mostly Cloudy",
    "snow3dayIn": 0.1
   }
  ],
