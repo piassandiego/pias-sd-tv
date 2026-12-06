@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-06T13:40:08+00:00",
+ "updated": "2026-12-06T14:45:33+00:00",
  "buoys": [
   {
    "waveFt": 4.6,
-   "periodS": 13,
-   "dirDeg": 270.0,
+   "periodS": 17,
+   "dirDeg": 275.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-06T12:56:00+00:00",
+   "time": "2026-12-06T13:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 3.6,
-   "periodS": 11,
-   "dirDeg": 288.0,
+   "waveFt": 3.3,
+   "periodS": 9,
+   "dirDeg": 284.0,
    "dir": "WNW",
-   "waterF": 72,
-   "time": "2026-12-06T12:56:00+00:00",
+   "waterF": 71,
+   "time": "2026-12-06T13:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 4.6,
-   "periodS": 15,
-   "dirDeg": 237.0,
-   "dir": "WSW",
+   "waveFt": 4.3,
+   "periodS": 14,
+   "dirDeg": 267.0,
+   "dir": "W",
    "waterF": 72,
-   "time": "2026-12-06T12:56:00+00:00",
+   "time": "2026-12-06T13:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 5.2,
-   "periodS": 17,
-   "dirDeg": 271.0,
+   "waveFt": 5.6,
+   "periodS": 13,
+   "dirDeg": 275.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-06T12:56:00+00:00",
+   "time": "2026-12-06T13:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -47,36 +47,36 @@
    "name": "Del Mar",
    "windMph": "10",
    "windDir": "E",
-   "tempF": 53,
-   "short": "Clear"
+   "tempF": 54,
+   "short": "Sunny"
   },
   {
    "name": "Torrey Pines",
    "windMph": "5",
    "windDir": "E",
-   "tempF": 46,
-   "short": "Clear"
+   "tempF": 47,
+   "short": "Sunny"
   },
   {
    "name": "La Jolla",
    "windMph": "5",
    "windDir": "E",
    "tempF": 50,
-   "short": "Clear"
+   "short": "Sunny"
   },
   {
    "name": "Pacific Beach",
    "windMph": "5",
    "windDir": "E",
    "tempF": 52,
-   "short": "Clear"
+   "short": "Sunny"
   },
   {
    "name": "Ocean Beach",
-   "windMph": "5",
+   "windMph": "10",
    "windDir": "E",
-   "tempF": 51,
-   "short": "Clear"
+   "tempF": 52,
+   "short": "Sunny"
   }
  ],
  "source": "Source: NOAA / CDIP buoys · wind: National Weather Service"
