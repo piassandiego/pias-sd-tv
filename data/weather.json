@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:48:44+00:00",
+ "updated": "2026-12-06T02:50:06+00:00",
  "place": "Rancho Peñasquitos · 9925 Carmel Mountain Rd",
  "current": {
   "tempF": 64,
@@ -11,10 +11,10 @@
   "obsTime": "2026-12-06T00:55:00+00:00"
  },
  "today": {
-  "high": 64,
+  "high": 55,
   "low": 43,
-  "short": "Sunny",
-  "name": "This Afternoon"
+  "short": "Mostly Clear",
+  "name": "Tonight"
  },
  "outlook": [
   {
