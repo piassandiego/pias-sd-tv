@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-06T17:41:45+00:00",
+ "updated": "2026-12-06T18:44:09+00:00",
  "buoys": [
   {
-   "waveFt": 4.3,
-   "periodS": 14,
-   "dirDeg": 268.0,
+   "waveFt": 4.6,
+   "periodS": 15,
+   "dirDeg": 274.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-06T16:56:00+00:00",
+   "time": "2026-12-06T17:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
    "waveFt": 3.0,
-   "periodS": 13,
-   "dirDeg": 296.0,
+   "periodS": 12,
+   "dirDeg": 291.0,
    "dir": "WNW",
    "waterF": 72,
-   "time": "2026-12-06T16:56:00+00:00",
+   "time": "2026-12-06T17:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 4.6,
-   "periodS": 17,
-   "dirDeg": 256.0,
-   "dir": "WSW",
+   "waveFt": 3.9,
+   "periodS": 14,
+   "dirDeg": 259.0,
+   "dir": "W",
    "waterF": 72,
-   "time": "2026-12-06T16:56:00+00:00",
+   "time": "2026-12-06T17:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 5.6,
-   "periodS": 15,
-   "dirDeg": 268.0,
+   "waveFt": 5.9,
+   "periodS": 17,
+   "dirDeg": 275.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-06T16:56:00+00:00",
+   "time": "2026-12-06T17:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -46,36 +46,36 @@
   {
    "name": "Del Mar",
    "windMph": "5",
-   "windDir": "E",
-   "tempF": 60,
+   "windDir": "SE",
+   "tempF": 63,
    "short": "Sunny"
   },
   {
    "name": "Torrey Pines",
    "windMph": "5",
-   "windDir": "E",
-   "tempF": 58,
+   "windDir": "SE",
+   "tempF": 63,
    "short": "Sunny"
   },
   {
    "name": "La Jolla",
    "windMph": "5",
    "windDir": "SE",
-   "tempF": 57,
+   "tempF": 62,
    "short": "Sunny"
   },
   {
    "name": "Pacific Beach",
    "windMph": "5",
-   "windDir": "E",
-   "tempF": 59,
+   "windDir": "SE",
+   "tempF": 64,
    "short": "Sunny"
   },
   {
    "name": "Ocean Beach",
    "windMph": "5",
    "windDir": "SE",
-   "tempF": 59,
+   "tempF": 64,
    "short": "Sunny"
   }
  ],
