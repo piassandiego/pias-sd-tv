@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-06T03:58:52+00:00",
+ "updated": "2026-12-06T04:58:48+00:00",
  "buoys": [
   {
-   "waveFt": 5.2,
-   "periodS": 11,
-   "dirDeg": 282.0,
-   "dir": "WNW",
-   "waterF": 72,
-   "time": "2026-12-06T03:26:00+00:00",
-   "id": "46225",
-   "name": "Torrey Pines Outer"
-  },
-  {
-   "waveFt": 4.3,
-   "periodS": 11,
-   "dirDeg": 294.0,
-   "dir": "WNW",
-   "waterF": 72,
-   "time": "2026-12-06T02:56:00+00:00",
-   "id": "46254",
-   "name": "Scripps Nearshore"
-  },
-  {
-   "waveFt": 4.9,
-   "periodS": 13,
-   "dirDeg": 277.0,
-   "dir": "W",
-   "waterF": 72,
-   "time": "2026-12-06T03:26:00+00:00",
-   "id": "46258",
-   "name": "Mission Bay West"
-  },
-  {
-   "waveFt": 6.6,
+   "waveFt": 5.6,
    "periodS": 13,
    "dirDeg": 280.0,
    "dir": "W",
    "waterF": 72,
-   "time": "2026-12-06T03:26:00+00:00",
+   "time": "2026-12-06T04:26:00+00:00",
+   "id": "46225",
+   "name": "Torrey Pines Outer"
+  },
+  {
+   "waveFt": 3.9,
+   "periodS": 13,
+   "dirDeg": 296.0,
+   "dir": "WNW",
+   "waterF": 71,
+   "time": "2026-12-06T04:26:00+00:00",
+   "id": "46254",
+   "name": "Scripps Nearshore"
+  },
+  {
+   "waveFt": 4.6,
+   "periodS": 15,
+   "dirDeg": 249.0,
+   "dir": "WSW",
+   "waterF": 72,
+   "time": "2026-12-06T04:26:00+00:00",
+   "id": "46258",
+   "name": "Mission Bay West"
+  },
+  {
+   "waveFt": 6.2,
+   "periodS": 13,
+   "dirDeg": 278.0,
+   "dir": "W",
+   "waterF": 72,
+   "time": "2026-12-06T04:26:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -46,36 +46,36 @@
   {
    "name": "Del Mar",
    "windMph": "5",
-   "windDir": "N",
-   "tempF": 62,
+   "windDir": "E",
+   "tempF": 60,
    "short": "Mostly Cloudy"
   },
   {
    "name": "Torrey Pines",
    "windMph": "5",
-   "windDir": "NE",
-   "tempF": 56,
+   "windDir": "E",
+   "tempF": 55,
    "short": "Partly Cloudy"
   },
   {
    "name": "La Jolla",
-   "windMph": "5",
-   "windDir": "N",
-   "tempF": 58,
+   "windMph": "0",
+   "windDir": "",
+   "tempF": 57,
    "short": "Mostly Cloudy"
   },
   {
    "name": "Pacific Beach",
    "windMph": "5",
-   "windDir": "N",
-   "tempF": 61,
+   "windDir": "NE",
+   "tempF": 60,
    "short": "Partly Cloudy"
   },
   {
    "name": "Ocean Beach",
    "windMph": "5",
-   "windDir": "N",
-   "tempF": 61,
+   "windDir": "E",
+   "tempF": 60,
    "short": "Partly Cloudy"
   }
  ],
