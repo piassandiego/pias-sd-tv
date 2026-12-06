@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T20:44:54+00:00",
+ "updated": "2026-12-06T21:43:31+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
    "tempF": 24,
-   "period": "Today",
+   "period": "This Afternoon",
    "short": "Sunny",
    "snow3dayIn": 0.0
   },
@@ -13,7 +13,7 @@
    "name": "Palisades Tahoe",
    "area": "Olympic Valley, CA",
    "tempF": 29,
-   "period": "Today",
+   "period": "This Afternoon",
    "short": "Widespread Frost",
    "snow3dayIn": 0.0,
    "snowDepthIn": 34,
