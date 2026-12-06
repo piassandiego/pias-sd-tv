@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:09:00+00:00",
+ "updated": "2026-12-06T08:28:33+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -16,8 +16,8 @@
    "period": "Tonight",
    "short": "Mostly Cloudy",
    "snow3dayIn": 0.0,
-   "snowDepthIn": 35,
-   "snowDepthDate": "2026-12-04"
+   "snowDepthIn": 34,
+   "snowDepthDate": "2026-12-05"
   },
   {
    "name": "Heavenly",
@@ -27,7 +27,7 @@
    "short": "Mostly Cloudy",
    "snow3dayIn": 0.0,
    "snowDepthIn": 16,
-   "snowDepthDate": "2026-12-04"
+   "snowDepthDate": "2026-12-05"
   },
   {
    "name": "Brian Head",
@@ -36,8 +36,8 @@
    "period": "Overnight",
    "short": "Partly Cloudy",
    "snow3dayIn": 0.0,
-   "snowDepthIn": 36,
-   "snowDepthDate": "2026-12-04"
+   "snowDepthIn": 35,
+   "snowDepthDate": "2026-12-05"
   },
   {
    "name": "Park City",
@@ -46,8 +46,8 @@
    "period": "Overnight",
    "short": "Partly Cloudy",
    "snow3dayIn": 0.0,
-   "snowDepthIn": 29,
-   "snowDepthDate": "2026-12-04"
+   "snowDepthIn": 30,
+   "snowDepthDate": "2026-12-05"
   }
  ],
  "source": "Mountain weather & snowfall: National Weather Service (not official resort reports); snow depth: USDA NRCS SNOTEL"
