@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:44:35+00:00",
+ "updated": "2026-12-07T01:03:59+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -23,24 +23,28 @@
    "tempF": 21,
    "period": "This Afternoon",
    "short": "Partly Sunny",
-   "snow3dayIn": 0.0
+   "snow3dayIn": 0.0,
+   "snowDepthIn": 16,
+   "snowDepthDate": "2026-12-05"
   },
   {
    "name": "Brian Head",
    "area": "Brian Head, UT",
-   "tempF": 22,
-   "period": "This Afternoon",
-   "short": "Sunny",
-   "snow3dayIn": 0.0
+   "tempF": 8,
+   "period": "Tonight",
+   "short": "Mostly Clear",
+   "snow3dayIn": 0.0,
+   "snowDepthIn": 35,
+   "snowDepthDate": "2026-12-05"
   },
   {
    "name": "Park City",
    "area": "Park City, UT",
-   "tempF": 25,
-   "period": "This Afternoon",
-   "short": "Sunny",
+   "tempF": 13,
+   "period": "Tonight",
+   "short": "Mostly Clear",
    "snow3dayIn": 0.0
   }
  ],
- "source": "Mountain weather & snowfall: National Weather Service (not official resort reports)"
+ "source": "Mountain weather & snowfall: National Weather Service (not official resort reports); snow depth: USDA NRCS SNOTEL"
 }

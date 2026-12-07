@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:40:19+00:00",
+ "updated": "2026-12-07T00:59:07+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -13,7 +13,7 @@
    "name": "Bear Mountain",
    "area": "Big Bear Mountain Resort",
    "tempF": 37,
-   "period": "Today",
+   "period": "This Afternoon",
    "short": "Sunny",
    "snow3dayIn": 0.0
   },
