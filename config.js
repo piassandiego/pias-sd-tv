@@ -37,7 +37,7 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/04-disc-golf-02.mp4' },
     { type: 'live', widget: 'weather', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-12-07-cash-in-your-gear.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-14-gifts-that-get-played-with.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/05-fitness-01.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
     { type: 'image', src: 'images/black-friday-sale.jpg', duration: 12, startDate: '2026-11-27', endDate: '2026-11-27' },
@@ -46,12 +46,12 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12, startDate: '2026-12-26' },   // info (featured) after the holiday promo
     { type: 'video', src: 'videos/06-football-01.mp4' },
     { type: 'live', widget: 'buying', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-12-06-rewards.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-13-winter-break-game-plan.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/07-general-01.mp4' },
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/08-general-02.mp4' },
     { type: 'image', src: 'images/services-snow.jpg', duration: 8 },   // info
-    { type: 'image', src: 'images/feed-2026-12-05-old-gear-in.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-12-make-room-under-the-tree.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/09-general-03.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
     { type: 'image', src: 'images/black-friday-sale.jpg', duration: 12, startDate: '2026-11-27', endDate: '2026-11-27' },
@@ -60,7 +60,7 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12, startDate: '2026-12-26' },   // info (featured) after the holiday promo
     { type: 'video', src: 'videos/10-golf-01.mp4' },
     { type: 'live', widget: 'snow-socal', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-11-22-fitness.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-11-text-tradein-rewards.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/11-golf-02.mp4' },
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/12-hockey-02.mp4' },
@@ -74,12 +74,12 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12, startDate: '2026-12-26' },   // info (featured) after the holiday promo
     { type: 'video', src: 'videos/14-holidays.mp4' },
     { type: 'image', src: 'images/services-bicycle.jpg', duration: 8 },   // info
-    { type: 'image', src: 'images/feed-2026-12-03-outgrown-trade-in.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-10-hit-the-ice.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/15-lacrosse-01.mp4' },
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/16-shop-online-01.mp4' },
     { type: 'live', widget: 'snow-west', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-11-21-lacrosse.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-09-check-off-their-list.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/17-snow-sports-01.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
     { type: 'image', src: 'images/black-friday-sale.jpg', duration: 12, startDate: '2026-11-27', endDate: '2026-11-27' },
@@ -88,12 +88,12 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12, startDate: '2026-12-26' },   // info (featured) after the holiday promo
     { type: 'video', src: 'videos/18-snow-sports-02.mp4' },
     { type: 'live', widget: 'textjoin', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-12-01-hockey-holidays.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-08-trade-up-a-size.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/19-soccer-01.mp4' },
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/20-pias-brand-commercial.mp4' },
     { type: 'live', widget: 'surf', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-11-17-golf.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-07-cash-in-your-gear.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/21-pias-sustainability-commercial.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
     { type: 'image', src: 'images/black-friday-sale.jpg', duration: 12, startDate: '2026-11-27', endDate: '2026-11-27' },
