@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-18T17:49:06+00:00",
+ "updated": "2026-12-18T21:43:43+00:00",
  "buoys": [
   {
-   "waveFt": 6.2,
+   "waveFt": 6.6,
    "periodS": 18,
-   "dirDeg": 281.0,
+   "dirDeg": 271.0,
    "dir": "W",
-   "waterF": 70,
-   "time": "2026-12-18T16:56:00+00:00",
+   "waterF": 71,
+   "time": "2026-12-18T20:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 3.0,
+   "waveFt": 3.3,
    "periodS": 18,
    "dirDeg": 304.0,
    "dir": "NW",
    "waterF": 71,
-   "time": "2026-12-18T16:56:00+00:00",
+   "time": "2026-12-18T20:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 4.9,
+   "waveFt": 5.6,
    "periodS": 18,
-   "dirDeg": 275.0,
+   "dirDeg": 274.0,
    "dir": "W",
    "waterF": 71,
-   "time": "2026-12-18T17:26:00+00:00",
+   "time": "2026-12-18T20:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 6.6,
+   "waveFt": 6.9,
    "periodS": 18,
-   "dirDeg": 275.0,
+   "dirDeg": 280.0,
    "dir": "W",
    "waterF": 70,
-   "time": "2026-12-18T16:56:00+00:00",
+   "time": "2026-12-18T20:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -46,36 +46,36 @@
   {
    "name": "Del Mar",
    "windMph": "5",
-   "windDir": "E",
-   "tempF": 61,
+   "windDir": "NW",
+   "tempF": 69,
    "short": "Sunny"
   },
   {
    "name": "Torrey Pines",
-   "windMph": "0",
-   "windDir": "",
-   "tempF": 61,
+   "windMph": "5",
+   "windDir": "NW",
+   "tempF": 72,
    "short": "Sunny"
   },
   {
    "name": "La Jolla",
-   "windMph": "0",
-   "windDir": "",
-   "tempF": 62,
+   "windMph": "5",
+   "windDir": "NW",
+   "tempF": 72,
    "short": "Sunny"
   },
   {
    "name": "Pacific Beach",
-   "windMph": "0",
-   "windDir": "",
-   "tempF": 62,
+   "windMph": "5",
+   "windDir": "NW",
+   "tempF": 70,
    "short": "Sunny"
   },
   {
    "name": "Ocean Beach",
-   "windMph": "0",
-   "windDir": "",
-   "tempF": 63,
+   "windMph": "5",
+   "windDir": "NW",
+   "tempF": 70,
    "short": "Sunny"
   }
  ],
