@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:43:31+00:00",
+ "updated": "2026-12-19T01:04:25+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -7,7 +7,7 @@
    "tempF": 54,
    "period": "This Afternoon",
    "short": "Sunny",
-   "snow3dayIn": 1.4
+   "snow3dayIn": 1.7
   },
   {
    "name": "Bear Mountain",
@@ -15,7 +15,7 @@
    "tempF": 54,
    "period": "This Afternoon",
    "short": "Sunny",
-   "snow3dayIn": 1.4
+   "snow3dayIn": 1.7
   },
   {
    "name": "Snow Valley",
@@ -23,7 +23,7 @@
    "tempF": 56,
    "period": "This Afternoon",
    "short": "Sunny",
-   "snow3dayIn": 0.8
+   "snow3dayIn": 1.2
   },
   {
    "name": "Mountain High",
