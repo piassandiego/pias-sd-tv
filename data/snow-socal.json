@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:02:13+00:00",
+ "updated": "2026-12-19T23:49:49+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -7,7 +7,7 @@
    "tempF": 58,
    "period": "This Afternoon",
    "short": "Sunny",
-   "snow3dayIn": 1.1
+   "snow3dayIn": 2.3
   },
   {
    "name": "Bear Mountain",
@@ -15,15 +15,15 @@
    "tempF": 59,
    "period": "This Afternoon",
    "short": "Sunny",
-   "snow3dayIn": 0.9
+   "snow3dayIn": 1.8
   },
   {
    "name": "Snow Valley",
    "area": "Running Springs",
-   "tempF": 60,
+   "tempF": 59,
    "period": "This Afternoon",
    "short": "Sunny",
-   "snow3dayIn": 0.7
+   "snow3dayIn": 1.8
   },
   {
    "name": "Mountain High",
