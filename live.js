@@ -1,6 +1,7 @@
-// Live info slides (weather, snow, surf). Data comes from data/*.json, which the
-// GitHub Action in .github/workflows/update-data.yml refreshes every 30 minutes
-// from National Weather Service, NOAA/CDIP buoys and USDA SNOTEL (all public domain).
+// Live info slides (weather, snow, surf, sports scores). Weather/snow/surf come
+// from data/*.json, which the GitHub Action in .github/workflows/update-data.yml
+// refreshes every 30 minutes from NWS, NOAA/CDIP buoys and USDA SNOTEL.
+// Sports scores (widget 'scores') are fetched in the browser by scores.js.
 // If a data file is missing or broken, render() resolves false and the slide is skipped.
 (() => {
   'use strict';
@@ -122,7 +123,9 @@
   window.TV_LIVE = {
     async render(widget, el) {
       try {
-        const html = STATIC[widget] ? STATIC[widget]() : widgets[widget] ? widgets[widget](await load(widget)) : null;
+        const html = widget === 'scores'
+          ? (window.TV_SCORES ? await window.TV_SCORES.html() : null)
+          : STATIC[widget] ? STATIC[widget]() : widgets[widget] ? widgets[widget](await load(widget)) : null;
         if (!html) return false;
         el.innerHTML = `<div class="live-inner live-${esc(widget)}">${html}</div>`;
         return true;

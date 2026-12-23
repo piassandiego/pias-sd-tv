@@ -71,3 +71,34 @@ ul.wants li::before { content: '◆'; color: #FF6600; position: absolute; left: 
 .iod-here { font-size: 3vh; color: #bbb; }
 .live-item h1 { font-size: 6.4vh; }
 .bf-std { font-size: 7vh; font-weight: 900; color: #EC008C; text-transform: uppercase; line-height: 1.05; }
+/* Sports scores slide */
+.live-scores .live-head { align-items: center; }
+.live-scores h1 { font-size: 7.4vh; }
+.sc-head-right { display: flex; flex-direction: column; align-items: flex-end; gap: 1vh; }
+.sc-head-right .live-logo { height: 8vh; }
+.sc-grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 1.4vh 1.6vw; min-height: 0; align-content: stretch; }
+.sc-grid.sc-n1, .sc-grid.sc-n2 { grid-template-columns: 1fr; }
+.sc-card { border: .35vh solid #333; border-radius: 1.2vh; padding: 1.1vh 1.3vw 1.2vh; display: flex; flex-direction: column; justify-content: center; gap: .5vh; background: #111; min-height: 0; }
+.sc-card.is-local { border-color: #EC008C; }
+.sc-card.is-live { border-color: #FF6600; }
+.sc-status { font-size: 2.3vh; font-weight: 800; color: #FF6600; text-transform: uppercase; letter-spacing: .04em; display: flex; align-items: center; gap: .6vw; }
+.sc-status.live { color: #EC008C; }
+.sc-status i { width: 1.3vh; height: 1.3vh; border-radius: 50%; background: #EC008C; display: inline-block; }
+.sc-row { display: grid; grid-template-columns: 5.2vh 8vh 1fr auto; align-items: center; gap: .8vw; }
+.sc-row img, .sc-logo-fallback { width: 5.2vh; height: 5.2vh; object-fit: contain; }
+.sc-row b { font-size: 3.5vh; font-weight: 900; }
+.sc-name { font-size: 2.6vh; color: #ccc; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sc-score { font-size: 4.4vh; font-weight: 900; min-width: 2.2em; text-align: right; }
+.sc-row.win .sc-score, .sc-row.win b { color: #fff; }
+.sc-row.lose { opacity: .62; }
+.sc-grid.sc-n1 .sc-row, .sc-grid.sc-n2 .sc-row { grid-template-columns: 8vh 12vh 1fr auto; }
+.sc-grid.sc-n1 .sc-row img, .sc-grid.sc-n2 .sc-row img, .sc-grid.sc-n1 .sc-logo-fallback, .sc-grid.sc-n2 .sc-logo-fallback { width: 8vh; height: 8vh; }
+.sc-grid.sc-n1 .sc-row b, .sc-grid.sc-n2 .sc-row b { font-size: 5.4vh; }
+.sc-grid.sc-n1 .sc-name, .sc-grid.sc-n2 .sc-name { font-size: 3.6vh; }
+.sc-grid.sc-n1 .sc-score, .sc-grid.sc-n2 .sc-score { font-size: 7vh; }
+.sc-grid.sc-n1 .sc-status, .sc-grid.sc-n2 .sc-status { font-size: 3.2vh; }
+.sc-grid.sc-n7, .sc-grid.sc-n8 { gap: 1vh 1.4vw; }
+.sc-grid.sc-n7 .sc-card, .sc-grid.sc-n8 .sc-card { padding: .8vh 1.1vw; }
+.sc-grid.sc-n7 .sc-row b, .sc-grid.sc-n8 .sc-row b { font-size: 3.1vh; }
+.sc-grid.sc-n7 .sc-score, .sc-grid.sc-n8 .sc-score { font-size: 3.8vh; }
+.sc-grid.sc-n7 .sc-name, .sc-grid.sc-n8 .sc-name { font-size: 2.3vh; }

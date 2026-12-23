@@ -12,9 +12,10 @@ window.TV_VERSION = Date.now();
 const css = document.createElement('link'); css.rel = 'stylesheet';
 css.href = 'style.css?v=' + window.TV_VERSION; document.head.appendChild(css);
 const config = document.createElement('script'); config.src = 'config.js?v=' + window.TV_VERSION;
-config.onload = () => { const start = () => { const liveJs = document.createElement('script');
+config.onload = () => { const start = () => { const scoresJs = document.createElement('script');
+scoresJs.src = 'scores.js?v=' + window.TV_VERSION; scoresJs.onload = scoresJs.onerror = () => { const liveJs = document.createElement('script');
 liveJs.src = 'live.js?v=' + window.TV_VERSION; liveJs.onload = liveJs.onerror = () => { const player = document.createElement('script');
-player.src = 'player.js?v=' + window.TV_VERSION; document.head.appendChild(player); }; document.head.appendChild(liveJs); };
+player.src = 'player.js?v=' + window.TV_VERSION; document.head.appendChild(player); }; document.head.appendChild(liveJs); }; document.head.appendChild(scoresJs); };
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once:true}); else start(); };
 document.head.appendChild(config);
 </script>
