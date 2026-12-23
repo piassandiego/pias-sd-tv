@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-23T08:41:01+00:00",
+ "updated": "2026-12-23T16:24:05+00:00",
  "buoys": [
   {
-   "waveFt": 5.6,
+   "waveFt": 3.6,
    "periodS": 11,
-   "dirDeg": 285.0,
-   "dir": "WNW",
+   "dirDeg": 278.0,
+   "dir": "W",
    "waterF": 70,
-   "time": "2026-12-23T07:56:00+00:00",
+   "time": "2026-12-23T15:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 4.6,
-   "periodS": 13,
-   "dirDeg": 289.0,
+   "waveFt": 3.6,
+   "periodS": 9,
+   "dirDeg": 288.0,
    "dir": "WNW",
-   "waterF": 70,
-   "time": "2026-12-23T07:56:00+00:00",
+   "waterF": 69,
+   "time": "2026-12-23T15:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 6.2,
-   "periodS": 12,
-   "dirDeg": 282.0,
-   "dir": "WNW",
+   "waveFt": 3.6,
+   "periodS": 11,
+   "dirDeg": 280.0,
+   "dir": "W",
    "waterF": 70,
-   "time": "2026-12-23T07:56:00+00:00",
+   "time": "2026-12-23T15:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 7.5,
-   "periodS": 12,
-   "dirDeg": 280.0,
-   "dir": "W",
+   "waveFt": 4.9,
+   "periodS": 9,
+   "dirDeg": 285.0,
+   "dir": "WNW",
    "waterF": 70,
-   "time": "2026-12-23T07:56:00+00:00",
+   "time": "2026-12-23T15:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -45,38 +45,38 @@
  "spots": [
   {
    "name": "Del Mar",
-   "windMph": "10",
+   "windMph": "15",
    "windDir": "E",
-   "tempF": 52,
-   "short": "Clear"
+   "tempF": 49,
+   "short": "Sunny"
   },
   {
    "name": "Torrey Pines",
    "windMph": "10",
    "windDir": "E",
-   "tempF": 46,
-   "short": "Clear"
+   "tempF": 45,
+   "short": "Sunny"
   },
   {
    "name": "La Jolla",
    "windMph": "10",
    "windDir": "E",
-   "tempF": 50,
-   "short": "Clear"
+   "tempF": 47,
+   "short": "Sunny"
   },
   {
    "name": "Pacific Beach",
    "windMph": "10",
-   "windDir": "NE",
-   "tempF": 51,
-   "short": "Clear"
+   "windDir": "E",
+   "tempF": 47,
+   "short": "Sunny"
   },
   {
    "name": "Ocean Beach",
    "windMph": "5",
    "windDir": "E",
-   "tempF": 50,
-   "short": "Clear"
+   "tempF": 47,
+   "short": "Sunny"
   }
  ],
  "source": "Source: NOAA / CDIP buoys · wind: National Weather Service"
