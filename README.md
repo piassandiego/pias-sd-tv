@@ -21,8 +21,9 @@ Change `tickerSpeed` for faster/slower scrolling; `tickerPosition` can be `'bott
 
 No sound is intentional: browsers require muted playback for reliable autoplay. A browser's first visit or device power-saving settings may still require a click. If playback stops, refresh and check Wi-Fi. Missing/broken media are skipped automatically.
 
-## Live info slides (weather, snow, surf)
+## Live info slides (weather, snow, surf, sports scores)
 - `live.js` draws `{ type: 'live', widget: '...' }` slides from `data/weather.json`, `data/snow-socal.json`, `data/snow-west.json`, `data/surf.json`.
 - `.github/workflows/update-data.yml` runs `scripts/update_data.py` every 30 minutes (and from the Actions tab → Run workflow) and commits the JSON only when it changed. NOAA buoy files block browser requests, so data is fetched server-side.
 - Sources (public domain, free): National Weather Service (api.weather.gov), NOAA NDBC / CDIP buoys, USDA NRCS SNOTEL snow depth. Snow numbers are mountain weather, not official resort reports.
-- If a data file is missing or broken, that slide is skipped automatically.
+- Sports scores (`widget: 'scores'`) are fetched in the browser by `scores.js` from ESPN’s public scoreboard (NHL, MLB, NFL, NBA, PWHL, Premier League). No API key or store PC change is needed. Scores refresh every 3 minutes. The slide is listed 3 times in the playlist and cycles to the next in-season league each time it appears. San Diego / SoCal teams (Padres, Chargers, Lakers, Clippers, Kings, Ducks) are listed first when they are playing.
+- If a data file is missing or broken, that slide is skipped automatically. If scores cannot load, the scores slide is skipped and the rest of the loop continues.
