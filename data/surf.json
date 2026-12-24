@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-24T08:30:29+00:00",
+ "updated": "2026-12-24T15:53:52+00:00",
  "buoys": [
   {
-   "waveFt": 2.6,
+   "waveFt": 2.0,
    "periodS": 12,
-   "dirDeg": 274.0,
+   "dirDeg": 278.0,
    "dir": "W",
-   "waterF": 70,
-   "time": "2026-12-24T07:56:00+00:00",
+   "waterF": 69,
+   "time": "2026-12-24T15:26:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 2.3,
+   "waveFt": 1.6,
    "periodS": 11,
-   "dirDeg": 287.0,
+   "dirDeg": 291.0,
    "dir": "WNW",
    "waterF": 69,
-   "time": "2026-12-24T07:56:00+00:00",
+   "time": "2026-12-24T15:26:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 2.6,
+   "waveFt": 2.3,
    "periodS": 12,
-   "dirDeg": 263.0,
+   "dirDeg": 281.0,
    "dir": "W",
    "waterF": 70,
-   "time": "2026-12-24T07:56:00+00:00",
+   "time": "2026-12-24T14:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 3.6,
+   "waveFt": 3.3,
    "periodS": 12,
-   "dirDeg": 282.0,
+   "dirDeg": 285.0,
    "dir": "WNW",
-   "waterF": 70,
-   "time": "2026-12-24T07:56:00+00:00",
+   "waterF": 69,
+   "time": "2026-12-24T14:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -47,36 +47,36 @@
    "name": "Del Mar",
    "windMph": "10",
    "windDir": "E",
-   "tempF": 51,
-   "short": "Clear"
+   "tempF": 48,
+   "short": "Sunny"
   },
   {
    "name": "Torrey Pines",
    "windMph": "5",
    "windDir": "E",
-   "tempF": 45,
-   "short": "Clear"
+   "tempF": 41,
+   "short": "Sunny"
   },
   {
    "name": "La Jolla",
    "windMph": "5",
    "windDir": "E",
-   "tempF": 48,
-   "short": "Clear"
+   "tempF": 46,
+   "short": "Sunny"
   },
   {
    "name": "Pacific Beach",
    "windMph": "5",
    "windDir": "E",
-   "tempF": 49,
-   "short": "Clear"
+   "tempF": 46,
+   "short": "Sunny"
   },
   {
    "name": "Ocean Beach",
    "windMph": "5",
    "windDir": "E",
-   "tempF": 49,
-   "short": "Clear"
+   "tempF": 45,
+   "short": "Sunny"
   }
  ],
  "source": "Source: NOAA / CDIP buoys · wind: National Weather Service"
