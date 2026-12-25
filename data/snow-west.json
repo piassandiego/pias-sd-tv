@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-25T16:21:43+00:00",
+ "updated": "2026-12-25T21:28:48+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
    "area": "Mammoth Lakes, CA",
    "tempF": 22,
    "period": "Christmas Day",
-   "short": "Snow",
-   "snow3dayIn": 10.4
+   "short": "Mostly Sunny",
+   "snow3dayIn": 11.0
   },
   {
    "name": "Palisades Tahoe",
    "area": "Olympic Valley, CA",
    "tempF": 30,
    "period": "Christmas Day",
-   "short": "Widespread Freezing Fog then Widespread Frost",
-   "snow3dayIn": 22.1,
+   "short": "Mostly Sunny",
+   "snow3dayIn": 20.2,
    "snowDepthIn": 31,
    "snowDepthDate": "2026-12-24"
   },
@@ -24,8 +24,8 @@
    "area": "South Lake Tahoe, CA",
    "tempF": 27,
    "period": "Christmas Day",
-   "short": "Chance Light Snow then Mostly Sunny",
-   "snow3dayIn": 10.1,
+   "short": "Mostly Sunny",
+   "snow3dayIn": 9.8,
    "snowDepthIn": 22,
    "snowDepthDate": "2026-12-24"
   },
@@ -35,7 +35,7 @@
    "tempF": 24,
    "period": "Christmas Day",
    "short": "Partly Sunny",
-   "snow3dayIn": 0.1,
+   "snow3dayIn": 0.2,
    "snowDepthIn": 34,
    "snowDepthDate": "2026-12-24"
   },
@@ -44,8 +44,8 @@
    "area": "Park City, UT",
    "tempF": 28,
    "period": "Christmas Day",
-   "short": "Chance Light Snow",
-   "snow3dayIn": 1.5,
+   "short": "Light Snow Likely",
+   "snow3dayIn": 2.7,
    "snowDepthIn": 28,
    "snowDepthDate": "2026-12-24"
   }

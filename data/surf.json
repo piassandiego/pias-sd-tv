@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-25T16:21:47+00:00",
+ "updated": "2026-12-25T21:28:53+00:00",
  "buoys": [
   {
    "waveFt": 2.3,
-   "periodS": 17,
-   "dirDeg": 282.0,
-   "dir": "WNW",
+   "periodS": 15,
+   "dirDeg": 261.0,
+   "dir": "W",
    "waterF": 69,
-   "time": "2026-12-25T15:56:00+00:00",
+   "time": "2026-12-25T20:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 1.3,
+   "waveFt": 1.6,
    "periodS": 17,
-   "dirDeg": 301.0,
+   "dirDeg": 299.0,
    "dir": "WNW",
    "waterF": 69,
-   "time": "2026-12-25T15:56:00+00:00",
+   "time": "2026-12-25T20:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 3.3,
-   "periodS": 18,
-   "dirDeg": 280.0,
-   "dir": "W",
+   "waveFt": 4.3,
+   "periodS": 17,
+   "dirDeg": 285.0,
+   "dir": "WNW",
    "waterF": 70,
-   "time": "2026-12-25T15:56:00+00:00",
+   "time": "2026-12-25T20:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 3.3,
-   "periodS": 17,
-   "dirDeg": 284.0,
-   "dir": "WNW",
+   "waveFt": 3.6,
+   "periodS": 15,
+   "dirDeg": 281.0,
+   "dir": "W",
    "waterF": 69,
-   "time": "2026-12-25T15:56:00+00:00",
+   "time": "2026-12-25T20:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -45,37 +45,37 @@
  "spots": [
   {
    "name": "Del Mar",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 53,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 63,
    "short": "Sunny"
   },
   {
    "name": "Torrey Pines",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 47,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 64,
    "short": "Sunny"
   },
   {
    "name": "La Jolla",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 50,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 63,
    "short": "Sunny"
   },
   {
    "name": "Pacific Beach",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 51,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 63,
    "short": "Sunny"
   },
   {
    "name": "Ocean Beach",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 50,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 63,
    "short": "Sunny"
   }
  ],
