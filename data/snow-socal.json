@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:08:47+00:00",
+ "updated": "2026-12-26T19:36:04+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -7,7 +7,7 @@
    "tempF": 47,
    "period": "Today",
    "short": "Sunny",
-   "snow3dayIn": 0.4
+   "snow3dayIn": 0.5
   },
   {
    "name": "Bear Mountain",
@@ -23,7 +23,7 @@
    "tempF": 47,
    "period": "Today",
    "short": "Sunny",
-   "snow3dayIn": 0.0
+   "snow3dayIn": 0.3
   },
   {
    "name": "Mountain High",
@@ -31,7 +31,7 @@
    "tempF": 51,
    "period": "Today",
    "short": "Sunny",
-   "snow3dayIn": 0.7
+   "snow3dayIn": 0.0
   }
  ],
  "source": "Mountain weather & snowfall: National Weather Service (not official resort reports)"
