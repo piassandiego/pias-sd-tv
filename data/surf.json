@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-27T16:52:49+00:00",
+ "updated": "2026-12-27T21:18:35+00:00",
  "buoys": [
   {
    "waveFt": 3.9,
-   "periodS": 15,
-   "dirDeg": 268.0,
+   "periodS": 13,
+   "dirDeg": 267.0,
    "dir": "W",
    "waterF": 69,
-   "time": "2026-12-27T16:26:00+00:00",
+   "time": "2026-12-27T20:56:00+00:00",
    "id": "46225",
    "name": "Torrey Pines Outer"
   },
   {
-   "waveFt": 3.0,
-   "periodS": 15,
-   "dirDeg": 296.0,
+   "waveFt": 2.6,
+   "periodS": 11,
+   "dirDeg": 285.0,
    "dir": "WNW",
    "waterF": 69,
-   "time": "2026-12-27T15:56:00+00:00",
+   "time": "2026-12-27T20:56:00+00:00",
    "id": "46254",
    "name": "Scripps Nearshore"
   },
   {
-   "waveFt": 5.2,
-   "periodS": 17,
-   "dirDeg": 277.0,
+   "waveFt": 4.9,
+   "periodS": 14,
+   "dirDeg": 270.0,
    "dir": "W",
    "waterF": 69,
-   "time": "2026-12-27T16:26:00+00:00",
+   "time": "2026-12-27T20:56:00+00:00",
    "id": "46258",
    "name": "Mission Bay West"
   },
   {
-   "waveFt": 6.2,
-   "periodS": 17,
-   "dirDeg": 280.0,
+   "waveFt": 6.9,
+   "periodS": 15,
+   "dirDeg": 270.0,
    "dir": "W",
    "waterF": 69,
-   "time": "2026-12-27T16:26:00+00:00",
+   "time": "2026-12-27T20:56:00+00:00",
    "id": "46232",
    "name": "Point Loma South"
   }
@@ -45,37 +45,37 @@
  "spots": [
   {
    "name": "Del Mar",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 56,
+   "windMph": "15",
+   "windDir": "NW",
+   "tempF": 66,
    "short": "Sunny"
   },
   {
    "name": "Torrey Pines",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 50,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 68,
    "short": "Sunny"
   },
   {
    "name": "La Jolla",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 54,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 67,
    "short": "Sunny"
   },
   {
    "name": "Pacific Beach",
-   "windMph": "5",
-   "windDir": "N",
-   "tempF": 54,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 67,
    "short": "Sunny"
   },
   {
    "name": "Ocean Beach",
-   "windMph": "5",
-   "windDir": "NE",
-   "tempF": 54,
+   "windMph": "10",
+   "windDir": "NW",
+   "tempF": 67,
    "short": "Sunny"
   }
  ],
