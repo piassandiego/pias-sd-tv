@@ -9,10 +9,7 @@ window.TV_CONFIG = {
   //   Data widgets: 'weather', 'snow-socal', 'snow-west', 'surf' (refreshed every 30 min
   //   by .github/workflows/update-data.yml) and 'item' (data/item-of-day.json, built by
   //   scripts/make_item_of_day.py). Promo widgets (text is set further down in this file):
-  //   'blackfriday', 'buying', 'textjoin', 'reviews'. Sports scores: 'scores' (NHL, MLB,
-  //   NFL, NBA, PWHL, Premier League; fetched live in the browser). A live slide with no
-  //   data is skipped. The scores slide is listed 3 times so it appears a few times per
-  //   loop; each appearance cycles to the next in-season league.
+  //   'blackfriday', 'buying', 'textjoin', 'reviews'. A live slide with no data is skipped.
   // Layout: every video is followed by one '// info' slide. Odd videos get a
   // '// info (featured)' slide alternating Black Friday and Item of the day; even videos
   // rotate policy, weather, buying, snow services, SoCal snow, reviews, bike services,
@@ -40,7 +37,6 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/04-disc-golf-02.mp4' },
     { type: 'live', widget: 'weather', duration: 12 },   // info
-    { type: 'live', widget: 'scores', duration: 14 },   // sports scores
     { type: 'image', src: 'images/feed-2026-12-21-we-buy-used-hockey-gear.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/05-fitness-01.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
@@ -50,12 +46,12 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12, startDate: '2026-12-26' },   // info (featured) after the holiday promo
     { type: 'video', src: 'videos/06-football-01.mp4' },
     { type: 'live', widget: 'buying', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-12-18-hit-the-slopes-for-less.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-28-new-year-new-home-gym.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/07-general-01.mp4' },
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/08-general-02.mp4' },
     { type: 'image', src: 'images/services-snow.jpg', duration: 8 },   // info
-    { type: 'image', src: 'images/feed-2026-12-15-cash-in-on-outgrown-gear.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-27-outgrown-it-trade-it-in.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/09-general-03.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
     { type: 'image', src: 'images/black-friday-sale.jpg', duration: 12, startDate: '2026-11-27', endDate: '2026-11-27' },
@@ -64,12 +60,11 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12, startDate: '2026-12-26' },   // info (featured) after the holiday promo
     { type: 'video', src: 'videos/10-golf-01.mp4' },
     { type: 'live', widget: 'snow-socal', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-12-20-turn-old-skates-into-holiday-cash.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-26-your-old-gear-cash-or-credit.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/11-golf-02.mp4' },
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/12-hockey-02.mp4' },
     { type: 'live', widget: 'reviews', duration: 12 },   // info
-    { type: 'live', widget: 'scores', duration: 14 },   // sports scores
     { type: 'image', src: 'images/follow-us.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/13-hockey-ccm-01.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
@@ -79,12 +74,12 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12, startDate: '2026-12-26' },   // info (featured) after the holiday promo
     { type: 'video', src: 'videos/14-holidays.mp4' },
     { type: 'image', src: 'images/services-bicycle.jpg', duration: 8 },   // info
-    { type: 'image', src: 'images/feed-2026-12-17-wrap-them-in-warm.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-25-gear-up-for-spring-ball.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/15-lacrosse-01.mp4' },
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/16-shop-online-01.mp4' },
     { type: 'live', widget: 'snow-west', duration: 12 },   // info
-    { type: 'image', src: 'images/feed-2026-12-14-gifts-that-get-played-with.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-24-greens-or-groomers.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/17-snow-sports-01.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
     { type: 'image', src: 'images/black-friday-sale.jpg', duration: 12, startDate: '2026-11-27', endDate: '2026-11-27' },
@@ -98,8 +93,7 @@ window.TV_CONFIG = {
     { type: 'live', widget: 'item', duration: 12 },   // info (featured)
     { type: 'video', src: 'videos/20-pias-brand-commercial.mp4' },
     { type: 'live', widget: 'surf', duration: 12 },   // info
-    { type: 'live', widget: 'scores', duration: 14 },   // sports scores
-    { type: 'image', src: 'images/feed-2026-12-16-snow-gifts-for-less.jpg', duration: 8 },   // social
+    { type: 'image', src: 'images/feed-2026-12-23-fairways-or-fresh-powder.jpg', duration: 8 },   // social
     { type: 'video', src: 'videos/21-pias-sustainability-commercial.mp4' },
     { type: 'live', widget: 'blackfriday', duration: 12, endDate: '2026-11-26' },   // info (featured) countdown through Thu
     { type: 'image', src: 'images/black-friday-sale.jpg', duration: 12, startDate: '2026-11-27', endDate: '2026-11-27' },
