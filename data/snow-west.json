@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:18:32+00:00",
+ "updated": "2026-12-28T01:31:48+00:00",
  "resorts": [
   {
    "name": "Mammoth Mountain",
@@ -7,7 +7,7 @@
    "tempF": 34,
    "period": "This Afternoon",
    "short": "Sunny",
-   "snow3dayIn": 34.7
+   "snow3dayIn": 39.6
   },
   {
    "name": "Palisades Tahoe",
@@ -15,7 +15,7 @@
    "tempF": 37,
    "period": "This Afternoon",
    "short": "Mostly Sunny",
-   "snow3dayIn": 37.7,
+   "snow3dayIn": 42.6,
    "snowDepthIn": 44,
    "snowDepthDate": "2026-12-26"
   },
@@ -25,27 +25,27 @@
    "tempF": 30,
    "period": "This Afternoon",
    "short": "Mostly Sunny",
-   "snow3dayIn": 26.3,
+   "snow3dayIn": 29.7,
    "snowDepthIn": 28,
    "snowDepthDate": "2026-12-26"
   },
   {
    "name": "Brian Head",
    "area": "Brian Head, UT",
-   "tempF": 29,
-   "period": "This Afternoon",
-   "short": "Sunny",
-   "snow3dayIn": 0.2,
+   "tempF": 14,
+   "period": "Tonight",
+   "short": "Clear",
+   "snow3dayIn": 0.3,
    "snowDepthIn": 34,
    "snowDepthDate": "2026-12-26"
   },
   {
    "name": "Park City",
    "area": "Park City, UT",
-   "tempF": 27,
-   "period": "This Afternoon",
-   "short": "Sunny",
-   "snow3dayIn": 2.1,
+   "tempF": 17,
+   "period": "Tonight",
+   "short": "Mostly Clear",
+   "snow3dayIn": 2.9,
    "snowDepthIn": 27,
    "snowDepthDate": "2026-12-26"
   }
