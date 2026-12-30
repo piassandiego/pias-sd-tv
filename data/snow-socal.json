@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T20:18:42+00:00",
+ "updated": "2026-12-30T01:28:53+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
    "area": "Big Bear Mountain Resort",
    "tempF": 37,
    "period": "This Afternoon",
-   "short": "Slight Chance Snow Showers",
-   "snow3dayIn": 0.0
+   "short": "Chance Snow Showers",
+   "snow3dayIn": 11.5
   },
   {
    "name": "Bear Mountain",
@@ -15,15 +15,15 @@
    "tempF": 38,
    "period": "This Afternoon",
    "short": "Slight Chance Snow Showers",
-   "snow3dayIn": 0.0
+   "snow3dayIn": 9.4
   },
   {
    "name": "Snow Valley",
    "area": "Running Springs",
    "tempF": 37,
    "period": "This Afternoon",
-   "short": "Slight Chance Rain And Snow Showers",
-   "snow3dayIn": 0.0
+   "short": "Chance Rain And Snow Showers",
+   "snow3dayIn": 1.4
   },
   {
    "name": "Mountain High",
@@ -31,7 +31,7 @@
    "tempF": 41,
    "period": "This Afternoon",
    "short": "Chance Light Rain",
-   "snow3dayIn": 0.2
+   "snow3dayIn": 1.9
   }
  ],
  "source": "Mountain weather & snowfall: National Weather Service (not official resort reports)"
