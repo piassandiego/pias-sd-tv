@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:57:06+00:00",
+ "updated": "2026-12-31T10:30:52+00:00",
  "resorts": [
   {
    "name": "Snow Summit",
@@ -7,7 +7,7 @@
    "tempF": 30,
    "period": "Tonight",
    "short": "Snow Showers then Rain And Snow Showers",
-   "snow3dayIn": 26.2
+   "snow3dayIn": 26.0
   },
   {
    "name": "Bear Mountain",
@@ -29,9 +29,9 @@
    "name": "Mountain High",
    "area": "Wrightwood",
    "tempF": 38,
-   "period": "Tonight",
+   "period": "Overnight",
    "short": "Rain",
-   "snow3dayIn": 4.4
+   "snow3dayIn": 8.8
   }
  ],
  "source": "Mountain weather & snowfall: National Weather Service (not official resort reports)"
